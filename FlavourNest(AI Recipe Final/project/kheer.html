@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kheer Recipe</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+   body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #f5efe6, #efe8db);
+      margin: 0;
+      padding: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+   
+
+    /* Back Link */
+    a.back-link {
+      position: absolute;
+      left: 30px;
+      top: 90px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      color: #6b4f36;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+      color: #e67e22;
+    }
+
+
+    /* Recipe Card */
+    .recipe-card {
+      background: #f2eedd;
+      border-radius: 28px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      border: 5px solid rgba(255,255,255,0.6);
+      width: 90%;
+      max-width: 700px;
+      margin-bottom: 30px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .recipe-card img {
+      width: 100%;
+      max-height: 350px;
+      object-fit: cover;
+      border-radius: 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+    }
+    .recipe-card h2 {
+      text-align: center;
+      color: #de6a0c;
+      margin: 10px 0 15px;
+      font-size: 28px;
+      font-family: "Playfair Display", serif;
+    }
+    .recipe-card h3 {
+      color: #6b4f36;
+      margin-top: 18px;
+      font-size: 20px;
+    }
+    .recipe-card p {
+      text-align: center;
+      font-size: 16px;
+      color: #4e3e33;
+      margin-bottom: 10px;
+    }
+    ul, ol {
+      width: 90%;
+      margin: 10px auto 20px auto;
+      padding-left: 20px;
+      font-size: 16px;
+      color: #4e3e33;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+
+    @media (max-width: 600px) {
+      .recipe-card { width: 100%; padding: 15px; }
+      .recipe-card h2 { font-size: 22px; }
+      ul, ol { font-size: 14px; }
+      .nav-menu { display: none; }
+      .hamburger { display: flex; }
+    }
+ </style>
+</head>
+<body>
+  <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link active">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link active">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+  <a href="recipes.html#popular" class="back-link">⬅ Back to Popular Recipes</a>
+
+  <h1>🍚 Kheer Recipe</h1>
+  <div class="recipe-card">
+    <img src="kheer.png" alt="Delicious Kheer">
+    <table>
+      <tr><th>Ingredient</th><th>Quantity</th></tr>
+      <tr><td>Milk</td><td>1 liter</td></tr>
+      <tr><td>Rice</td><td>½ cup (soaked)</td></tr>
+      <tr><td>Sugar</td><td>½ cup</td></tr>
+      <tr><td>Cardamom</td><td>3-4</td></tr>
+      <tr><td>Dry fruits</td><td>as desired</td></tr>
+      <tr><td>Kewra essence</td><td>few drops</td></tr>
+    </table>
+    <div class="instructions">
+      <strong>Instructions:</strong><br>
+      1. Boil milk in a deep pan, add soaked rice and cook on low flame.<br>
+      2. Stir occasionally until rice becomes soft and mixture thickens.<br>
+      3. Add sugar and cardamom, mix well and cook for 5 minutes.<br>
+      4. Add kewra essence and garnish with dry fruits.<br>
+      5. Serve chilled or warm.
+    </div>
+  </div>
+  
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>FlavourNest</span>
+                </div>
+                <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="desi.html">Desi Recipes</a></li>
+                    <li><a href="dessert.html">Desserts</a></li>
+                    <li><a href="Fast food.html">Fast Food</a></li>
+                    <li><a href="drinks.html">Drinks</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>Gujranwala, Pakistan</li>
+                    <li>hello@flavournest.pk</li>
+                    <li>+92 300 1234567</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+        </div>
+    </div>
+</footer>
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+<script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

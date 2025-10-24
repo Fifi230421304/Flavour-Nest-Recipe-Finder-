@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavourNest - Authentic Pakistani Recipes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> 
+    <style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+
+
+
+/* Hide hamburger on desktop by default */
+.hamburger {
+  display: none;
+  cursor: pointer;
+}
+
+/* Simple hamburger styling (three bars) */
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: #8b4513;
+  margin: 5px 0;
+  transition: 0.3s;
+}
+/* RESPONSIVE: on small screens hide desktop menu and show hamburger + mobile menu */
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none !important; /* hide desktop menu on small screens */
+  }
+
+  .hamburger {
+    display: block; /* show hamburger on small screens */
+  }
+
+  /* Ensure mobile menu overlays correctly */
+  .mobile-menu {
+    display: none;
+    position: absolute;
+    top: 64px; /* adjust according to navbar height */
+    left: 0;
+    right: 0;
+    z-index: 999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  }
+
+  .mobile-menu.active {
+    display: block;
+  }
+}
+
+
+/* On larger screens ensure mobile menu is hidden */
+@media (min-width: 769px) {
+  .mobile-menu {
+    display: none !important;
+  }
+}
+</style>
+</head>
+<body>
+   <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link active">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+<!-- Hero Section -->
+<section id="home" class="section active">
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Discover Authentic Pakistani Flavours</h1>
+            <p>From traditional desi recipes to modern fusion dishes, find your next favorite meal</p>
+            <div class="search-container">
+                <div class="search-bar-wrapper">
+                    <input type="text" id="searchInput" placeholder="Search Recipes with AI" class="search-input">
+                    <i class="fas fa-search search-icon" id="searchIcon"></i>
+                </div>
+                <div class="search-options mt-3">
+                    <div class="checkbox-group">
+                        <input type="radio" id="searchByRecipe" name="searchType" value="recipe" checked>
+                        <label class="checkbox-label" for="searchByRecipe">Search by Recipe</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="radio" id="searchByIngredients" name="searchType" value="ingredients">
+                        <label class="checkbox-label" for="searchByIngredients">Search by Ingredients</label>
+                    </div>
+                    <div class="d-flex justify-content-center mt-2">
+                        <button id="addBtn" class="btn submit-btn add-btn" type="button" onclick="addIngredient()">Add</button>
+                    </div>
+                    <div id="ingredientsList" class="mt-2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<div id="loading" class="loading" style="display: none;">Searching for recipes...</div>
+<div id="error" class="error" style="display: none;"></div>
+<div class="container">
+    <ul class="recipe-list" id="recipeList"></ul>
+</div>
+  
+
+    <!-- Recipe Categories Section -->
+    <section id="recipes">
+        <div class="categories-section">
+            <div class="container">
+                <h2>Explore Recipe Categories</h2>
+                <div class="categories-grid large">
+                    <a href="desi.html">
+                        <div class="category-card" data-category="desi">
+                            <i class="fas fa-utensils"></i>
+                            <h3>Desi Recipes</h3>
+                        </div>
+                    </a>
+                    <a href="fast food.html">
+                        <div class="category-card" data-category="fast-food">
+                            <i class="fas fa-hamburger"></i>
+                            <h3>Fast Food</h3>
+                        </div>
+                    </a>
+                    <a href="drinks.html">
+                        <div class="category-card" data-category="drinks">
+                            <i class="fas fa-coffee"></i>
+                            <h3>Drinks</h3>
+                        </div>
+                    </a>
+                    <a href="soup.html">
+                        <div class="category-card" data-category="soups">
+                            <i class="fas fa-mug-hot fa-3x" style="color:#d75f27;"></i>
+                            <h3>Soups</h3>
+                        </div>
+                    </a>
+                    <a href="salad.html">
+                        <div class="category-card" data-category="salads">
+                            <i class="fas fa-leaf"></i>
+                            <h3>Salads</h3>
+                        </div>
+                    </a>
+                    <a href="dessert.html">
+                        <div class="category-card" data-category="desserts">
+                            <i class="fas fa-birthday-cake"></i>
+                            <h3>Desserts</h3>
+                        </div>
+                    </a>
+                    <a href="chinese.html">
+                        <div class="category-card" data-category="chinese">
+                            <i class="fas fa-dragon"></i>
+                            <h3>Chinese</h3>
+                        </div>
+                    </a>
+                    <a href="breads .html">
+                        <div class="category-card" data-category="breads">
+                            <i class="fas fa-bread-slice"></i>
+                            <h3>Breads</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Featured Recipes Section -->
+    <section id="featured">
+        <div class="featured-section">
+            <div class="container">
+                <h2>Featured Recipes</h2>
+                <div class="recipes-grid">
+                    <!-- Card 1 -->
+                    <div class="recipe-card" data-id="1">
+                        <a href="chicken biryani.html">
+                            <div class="recipe-image">
+                                <img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg" alt="Chicken Biryani">
+                            </div>
+                            <div class="recipe-content">
+                                <span class="recipe-category">Desi</span>
+                                <h3>Chicken Biryani</h3>
+                                <p>Aromatic basmati rice with tender chicken and traditional spices</p>
+                                <div class="recipe-meta">
+                                    <span><i class="far fa-clock"></i> 45 mins</span>
+                                    <span><i class="fas fa-star"></i> 4.8</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="recipe-card" data-id="2">
+                        <a href="chapli kabbab.html">
+                            <div class="recipe-image">
+                                <img src="chapli kabab.png" alt="Chapli Kabab">
+                            </div>
+                            <div class="recipe-content">
+                                <span class="recipe-category">Desi</span>
+                                <h3>Chapli Kabab</h3>
+                                <p>Spicy flat kebabs from Peshawar with authentic flavors</p>
+                                <div class="recipe-meta">
+                                    <span><i class="far fa-clock"></i> 30 mins</span>
+                                    <span><i class="fas fa-star"></i> 4.7</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="recipe-card" data-id="3">
+                        <a href="gulam jamun.html">
+                            <div class="recipe-image">
+                                <img src="gulab jamun.png" alt="Gulab Jamun">
+                            </div>
+                            <div class="recipe-content">
+                                <span class="recipe-category">Desserts</span>
+                                <h3>Gulab Jamun</h3>
+                                <p>Soft milk dumplings in fragrant rose syrup</p>
+                                <div class="recipe-meta">
+                                    <span><i class="far fa-clock"></i> 40 mins</span>
+                                    <span><i class="fas fa-star"></i> 4.9</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="recipe-card" data-id="4">
+                        <a href="chicken karahi.html">
+                            <div class="recipe-image">
+                                <img src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg" alt="Karahi Chicken">
+                            </div>
+                            <div class="recipe-content">
+                                <span class="recipe-category">Desi</span>
+                                <h3>Karahi Chicken</h3>
+                                <p>Traditional tomato-based curry with tender chicken pieces</p>
+                                <div class="recipe-meta">
+                                    <span><i class="far fa-clock"></i> 35 mins</span>
+                                    <span><i class="fas fa-star"></i> 4.6</span>
+                                </div>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+   <!-- Blog Preview -->
+     <section id="Blog">
+        <div class="blog-preview">
+            <div class="container">
+                <h2>Latest from Our Blog</h2>
+                <div class="section-header">
+                 <button onclick="window.location.href='blog.html'" class="view-all-btn"><i class="fas fa-arrow-left"></i> View All Posts</button>
+                </div>
+                <div class="blog-grid">
+                    <!-- Card 1 -->
+
+                    <article class="blog-card" data-id="1">
+                       <a href="benefits-pakistani-spices.html" class="click-card" style="text-decoration:none;color:inherit;">
+                        <div class="blog-image">
+                         <img src="spice1.jpeg" alt="Pakistani Spices">
+                            </div>
+                        <div class="blog-content">
+                            <span class="blog-category">Health & Nutrition</span>
+                            <h3>Benefits of Traditional Pakistani Spices</h3>
+                            <p>Discover the incredible health benefits of turmeric, cumin, coriander and other spices commonly used in Pakistani cuisine.</p>
+                            <div class="blog-meta">
+                                <span>By Dr. Fatima Khan</span>
+                                <span>2 days ago</span>
+                            </div>
+                        </div>
+                        </a>
+                    </article>
+                 <!-- Card 2 -->  
+                   <article class="blog-card" data-id="2">
+                       <a href="winter-recipes.html" class="click-card" style="text-decoration:none;color:inherit;">
+                        <div class="blog-image">
+                         <img src="winter1.jpeg" alt="Winter Recipes">
+                            </div>
+                          <div class="blog-content">
+                            <span class="blog-category">Seasonal</span>
+                            <h3>Seasonal Winter Recipes for Pakistan</h3>
+                            <p>Warm up with these traditional winter dishes perfect for the Pakistani climate and seasonal ingredients.</p>
+                            <div class="blog-meta">
+                                <span>By Chef Ahmed Ali</span>
+                                <span>5 days ago</span>
+                            </div>
+                        </div>
+                        </a>
+                    </article>
+                    <!-- Card 3 -->  
+                   <article class="blog-card" data-id="2">
+                       <a href="healthy-ramadan-iftar.html" class="click-card" style="text-decoration:none;color:inherit;">
+                        <div class="blog-image">
+                         <img src="ramadan1.jpeg" alt="Diet-tips">
+                            </div>
+                       <div class="blog-content">
+                            <span class="blog-category">Diet & Nutrition</span>
+                            <h3>Healthy Ramadan Iftar Ideas</h3>
+                            <p>Nutritious and delicious iftar recipes that will keep you energized throughout the holy month.</p>
+                            <div class="blog-meta">
+                                <span>By Nutritionist Sara Ahmed</span>
+                                <span>1 week ago</span>
+                            </div>
+                        </div>
+                        </a>
+                    </article>
+                </div>
+                    </section>
+        
+   
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>FlavourNest</span>
+                    </div>
+                    <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="desi.html">Desi Recipes</a></li>
+                        <li><a href="dessert.html">Desserts</a></li>
+                        <li><a href="Fast food.html">Fast Food</a></li>
+                        <li><a href="drinks.html">Drinks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Gujranwala, Pakistan</li>
+                        <li>hello@flavournest.pk</li>
+                        <li>+92 300 1234567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="jn.js"></script>
+    <script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

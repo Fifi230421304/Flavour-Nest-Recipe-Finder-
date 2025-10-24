@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salad Recipes</title>
+    <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+     body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #f5efe6, #efe8db);
+      margin: 0;
+      padding: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    
+
+    /* ✅ Back Link */
+    a.back-link {
+      position: absolute;
+      left: 30px;
+      top: 90px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      color: #6b4f36;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+      color: #e67e22;
+    }
+
+
+    /* ✅ Page Heading */
+    h1 {
+      text-align: center;
+      font-size: 42px;
+      color: #6b4f36;
+      margin: 10px 0 25px;
+      font-family: "Playfair Display", serif;
+    }
+
+    /* ✅ Recipe Cards (same as seekh kabab page) */
+    .card {
+      background: #f2eedd;
+      border-radius: 28px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      border: 5px solid rgba(255,255,255,0.6);
+      width: 90%;
+      max-width: 700px;
+      margin: 20px auto;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: all 0.3s ease-in-out;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      max-height: 350px;
+      object-fit: cover;
+      border-radius: 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+    }
+    .card h2 {
+      color: #de6a0c;
+      font-size: 28px;
+      margin: 5px 0 15px;
+      font-family: "Playfair Display", serif;
+      text-align: center;
+    }
+
+    /* ✅ Table Styling */
+    table {
+      width: 95%;
+      margin: 10px auto;
+      border-collapse: separate;
+      border-spacing: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.04);
+    }
+    th, td {
+      border: 1px solid #d8cbb9;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background: #eaddcc;
+      font-weight: bold;
+      color: #4e3e33;
+    }
+    p {
+      width: 90%;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #4e3e33;
+      text-align: left;
+    }
+   
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link active">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+  <a href="index.html#recipes" class="back-link">⬅ Back to Recipes</a>
+  <h1>Salad Recipes</h1>
+
+  <!-- ✅ Salad Cards -->
+  <div class="card">
+    <h2>1. Chicken Pasta Salad 🍝</h2>
+    <img src="chicken pasta salad.png" alt="Chicken Pasta Salad">
+    <table>
+      <tr><th>Ingredients</th></tr>
+      <tr><td>2 cups pasta (cooked & cooled)</td></tr>
+      <tr><td>1 cup grilled chicken (shredded)</td></tr>
+      <tr><td>1 cup capsicum (diced)</td></tr>
+      <tr><td>½ cup cucumber (diced)</td></tr>
+      <tr><td>½ cup sweet corn</td></tr>
+      <tr><td>½ cup mayonnaise</td></tr>
+      <tr><td>1 tbsp lemon juice</td></tr>
+      <tr><td>Salt & pepper</td></tr>
+    </table>
+    <p><b>Recipe:</b><br>
+      Combine pasta, chicken, capsicum, cucumber, and corn in a bowl.<br>
+      Mix mayonnaise, lemon juice, salt, and pepper for dressing.<br>
+      Toss everything together. Chill & serve.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>2. Egg Salad 🥚</h2>
+    <img src="Egg salad.png" alt="Egg Salad">
+    <table>
+      <tr><th>Ingredients</th></tr>
+      <tr><td>6 hard-boiled eggs (chopped)</td></tr>
+      <tr><td>3 tbsp mayonnaise</td></tr>
+      <tr><td>1 tsp mustard (optional)</td></tr>
+      <tr><td>1 tbsp green onion (chopped)</td></tr>
+      <tr><td>½ tsp salt & pepper</td></tr>
+      <tr><td>Bread slices / lettuce leaves (for serving)</td></tr>
+    </table>
+    <p><b>Recipe:</b><br>
+      Mash boiled eggs in a bowl.<br>
+      Mix in mayonnaise, mustard, onion, salt, and pepper.<br>
+      Serve on bread as a sandwich or on lettuce leaves.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>3. Greek Chicken Salad 🥗</h2>
+    <img src="Greek chicken salad.png" alt="Greek Chicken Salad">
+    <table>
+      <tr><th>Ingredients</th></tr>
+      <tr><td>2 cups grilled chicken (cubed)</td></tr>
+      <tr><td>1 cup cucumber (sliced)</td></tr>
+      <tr><td>1 cup cherry tomatoes (halved)</td></tr>
+      <tr><td>½ cup red onion (sliced)</td></tr>
+      <tr><td>½ cup black olives</td></tr>
+      <tr><td>½ cup feta cheese (crumbled)</td></tr>
+      <tr><td>2 tbsp olive oil</td></tr>
+      <tr><td>1 tbsp lemon juice</td></tr>
+      <tr><td>1 tsp oregano</td></tr>
+      <tr><td>Salt & pepper</td></tr>
+    </table>
+    <p><b>Recipe:</b><br>
+      In a bowl, combine chicken, cucumber, tomatoes, onion, olives, and feta.<br>
+      Mix olive oil, lemon juice, oregano, salt & pepper.<br>
+      Pour over salad, toss gently. Serve chilled or at room temp.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>4. Mixed Beans Salad 🌱</h2>
+    <img src="Mixed Beans Salad.png" alt="Mixed Beans Salad">
+    <table>
+      <tr><th>Ingredients</th></tr>
+      <tr><td>2 cans mixed beans (rinsed)</td></tr>
+      <tr><td>½ cup broccoli florets</td></tr>
+      <tr><td>½ cup red bell pepper</td></tr>
+      <tr><td>½ cup cucumber</td></tr>
+      <tr><td>½ cup shredded carrots</td></tr>
+      <tr><td>½ cup cherry tomatoes</td></tr>
+      <tr><td>½ cup shredded cheddar (optional)</td></tr>
+      <tr><td>2 tbsp olive oil</td></tr>
+      <tr><td>1 tbsp lemon juice</td></tr>
+      <tr><td>Salt & pepper</td></tr>
+    </table>
+    <p><b>Recipe:</b><br>
+      Mix all beans and vegetables in a large bowl.<br>
+      Whisk olive oil, lemon juice, salt, pepper.<br>
+      Pour dressing over beans, toss well. Chill & serve.
+    </p>
+  </div>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>FlavourNest</span>
+                </div>
+                <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="desi.html">Desi Recipes</a></li>
+                    <li><a href="dessert.html">Desserts</a></li>
+                    <li><a href="Fast food.html">Fast Food</a></li>
+                    <li><a href="drinks.html">Drinks</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>Gujranwala, Pakistan</li>
+                    <li>hello@flavournest.pk</li>
+                    <li>+92 300 1234567</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+        </div>
+    </div>
+</footer>
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-menu').classList.toggle('show');
+    }
+  </script>
+  <script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+</body>
+</html>

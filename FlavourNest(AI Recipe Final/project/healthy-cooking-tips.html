@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Cooking Tips for Pakistani Cuisine - FlavourNest</title>
+    <link rel="stylesheet" href="pms.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+</style>
+</head>
+<body>
+   <nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link active">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+    <!-- Article Section -->
+    <section class="section active">
+        <div class="container">
+            <!-- Back Navigation -->
+            <div style="margin-bottom: 30px; padding-top: 30px;">
+                <a href="diet-tips.html" class="view-all-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Diet Tips
+                </a>
+            </div>
+
+            <!-- Article Header -->
+            <div class="about-story">
+                <div class="story-header">
+                    <i class="fas fa-heart"></i>
+                    <div>
+                        <h1>Healthy Cooking Tips for Pakistani Cuisine</h1>
+                        <p>Learn how to make your favorite Pakistani dishes healthier without compromising on taste</p>
+                    </div>
+                </div>
+                
+                <!-- Article Meta -->
+                <div class="post-meta" style="margin-bottom: 30px; display: flex; justify-content: space-between; align-items: center;">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <span class="post-category">Diet Tips</span>
+                        <span style="color: #999; font-size: 0.9rem;">5 min read</span>
+                    </div>
+                    <div class="author-info" style="display: flex; align-items: center; gap: 15px;">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <p class="author-name">Chef Nutritionist Hina Ahmad</p>
+                            <p class="post-date">2 weeks ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Image -->
+                <div style="margin-bottom: 40px; border-radius: 16px; overflow: hidden;">
+                    <img src="health1.jpeg" style="width:100%; height:100%; object-fit:contain;" />
+                </div>
+
+                <!-- Article Content -->
+                <div class="story-text">
+                    <p>Learn how to make your favorite Pakistani dishes healthier without compromising on taste. Simple substitutions and cooking techniques that can reduce oil content, increase nutritional value, and make traditional recipes suitable for modern dietary needs and health goals. Use yogurt instead of cream, grill instead of frying, and add more vegetables to traditional dishes.</p>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Smart Ingredient Substitutions</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Dairy Alternatives</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Replace heavy cream with yogurt:</strong> Use thick Greek yogurt or hung curd in curries for creaminess without excess fat</li>
+                        <li><strong>Use low-fat milk:</strong> Substitute whole milk with 2% or skim milk in chai and desserts</li>
+                        <li><strong>Coconut milk alternative:</strong> Use light coconut milk or make your own with less coconut</li>
+                        <li><strong>Paneer substitute:</strong> Use tofu or low-fat cottage cheese for protein with fewer calories</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Oil and Fat Reduction</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Reduce ghee quantity:</strong> Use half the amount called for in recipes</li>
+                        <li><strong>Use cooking spray:</strong> For sautéing vegetables and preventing sticking</li>
+                        <li><strong>Steam instead of fry:</strong> Steam vegetables before adding to curries</li>
+                        <li><strong>Bake samosas:</strong> Brush with oil and bake instead of deep frying</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Grain and Carbohydrate Swaps</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Brown rice for white rice:</strong> Higher fiber and nutrients</li>
+                        <li><strong>Whole wheat flour:</strong> Use in rotis and naans for added fiber</li>
+                        <li><strong>Quinoa in biryani:</strong> Mix with rice or replace partially</li>
+                        <li><strong>Cauliflower rice:</strong> Use as a low-carb rice substitute</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Healthy Cooking Methods</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Grilling and Roasting</h4>
+                    <p><strong>Benefits:</strong> Reduces oil content while adding smoky flavors</p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Grill chicken tikka instead of frying</li>
+                        <li>Roast vegetables for curries</li>
+                        <li>Use tandoor-style cooking at home</li>
+                        <li>Grill fish with minimal oil</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Steaming and Poaching</h4>
+                    <p><strong>Benefits:</strong> Preserves nutrients and natural flavors</p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Steam vegetables before adding to dishes</li>
+                        <li>Poach chicken for salads</li>
+                        <li>Steam fish with spices</li>
+                        <li>Use steamer baskets for healthy cooking</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Slow Cooking</h4>
+                    <p><strong>Benefits:</strong> Develops flavors without excess oil</p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Use slow cooker for dal and stews</li>
+                        <li>Braise meats with minimal oil</li>
+                        <li>Cook beans and lentils slowly</li>
+                        <li>Make healthy bone broths</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Vegetable Enhancement Strategies</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Adding More Vegetables</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>In meat curries:</strong> Add carrots, peas, and bell peppers</li>
+                        <li><strong>In rice dishes:</strong> Include mixed vegetables in biryani</li>
+                        <li><strong>In dal:</strong> Add spinach, tomatoes, and onions</li>
+                        <li><strong>In kebabs:</strong> Mix grated vegetables with meat</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Hidden Vegetable Techniques</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li>Puree vegetables into curry bases</li>
+                        <li>Grate carrots and zucchini into keema</li>
+                        <li>Add finely chopped spinach to rotis</li>
+                        <li>Use vegetable purees as thickeners</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Spice and Flavor Enhancement</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Natural Flavor Boosters</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Fresh herbs:</strong> Use mint, coriander, and basil generously</li>
+                        <li><strong>Citrus:</strong> Add lemon juice for brightness</li>
+                        <li><strong>Aromatics:</strong> Use fresh ginger, garlic, and onions</li>
+                        <li><strong>Whole spices:</strong> Toast for maximum flavor impact</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Reducing Salt and Sugar</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li>Use herbs and spices instead of extra salt</li>
+                        <li>Add natural sweetness with dates or jaggery</li>
+                        <li>Use tomatoes for natural umami</li>
+                        <li>Enhance flavors with vinegar or tamarind</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Healthy Recipe Makeovers</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Healthier Biryani</h4>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Use brown rice mixed with white rice</li>
+                        <li>Add extra vegetables like carrots and peas</li>
+                        <li>Use less ghee and more yogurt for moisture</li>
+                        <li>Include lean protein like chicken breast</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Lighter Curry Base</h4>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Use onion and tomato puree as base</li>
+                        <li>Add yogurt gradually to prevent curdling</li>
+                        <li>Use minimal oil for tempering</li>
+                        <li>Thicken with vegetable purees</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Baked Pakoras</h4>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Use minimal oil in batter</li>
+                        <li>Bake at high temperature for crispiness</li>
+                        <li>Add extra vegetables for nutrition</li>
+                        <li>Serve with yogurt-based chutneys</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Portion Control Tips</h3>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li>Use smaller plates to control portions</li>
+                        <li>Fill half the plate with vegetables</li>
+                        <li>Eat slowly and mindfully</li>
+                        <li>Start meals with salad or soup</li>
+                        <li>Drink water before eating</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Meal Planning for Health</h3>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li>Plan balanced meals with protein, carbs, and vegetables</li>
+                        <li>Prepare healthy snacks in advance</li>
+                        <li>Cook in batches and freeze portions</li>
+                        <li>Keep healthy ingredients readily available</li>
+                        <li>Balance indulgent dishes with lighter options</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Conclusion</h3>
+                    <p>Making Pakistani cuisine healthier doesn't mean sacrificing the flavors we love. With smart substitutions, better cooking methods, and mindful ingredient choices, we can enjoy our traditional dishes while supporting our health goals. Start with small changes and gradually incorporate more healthy techniques into your cooking routine.</p>
+                </div>
+            </div>
+
+            <!-- Related Articles -->
+            <div class="health-tips">
+                <h3>Related Articles</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h4><a href="weight-management.html" class="link">Weight Management Tips</a></h4>
+                        <p>Learn how to manage weight with Pakistani food.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4><a href="health-nutrition.html" class="link">Health & Nutrition</a></h4>
+                        <p>Discover the nutritional benefits of Pakistani ingredients.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+  <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>FlavourNest</span>
+                    </div>
+                    <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="desi.html">Desi Recipes</a></li>
+                        <li><a href="dessert.html">Desserts</a></li>
+                        <li><a href="Fast food.html">Fast Food</a></li>
+                        <li><a href="drinks.html">Drinks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Gujranwala, Pakistan</li>
+                        <li>hello@flavournest.pk</li>
+                        <li>+92 300 1234567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+            </div>
+        </div>
+    </footer>
+  <script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+<script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

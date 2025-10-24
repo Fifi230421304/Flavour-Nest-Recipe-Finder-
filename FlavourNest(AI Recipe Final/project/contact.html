@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - FlavourNest</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+</style>
+</head>
+<body>
+    <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link active">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+  </ul>
+</nav>
+
+
+    <!-- Contact Section -->
+    <section class="section active">
+        <div class="container">
+            <div class="page-header">
+                <h1>Get in Touch</h1>
+                <p>We'd love to hear from you! Share your feedback, recipes, or just say hello.</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <p class="contact-label">Phone</p>
+                                <p>+92 300 1234567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <p class="contact-label">Email</p>
+                                <p>hello@flavournest.pk</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <p class="contact-label">Address</p>
+                                <p>Gujranwala, Pakistan</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <p class="contact-label">Business Hours</p>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-section">
+                        <h3>Follow Us</h3>
+                        <p>Stay updated with our latest recipes and tips</p>
+                        <div class="social-links">
+                            <div class="social-icon"><i class="fab fa-facebook-f"></i></div>
+                            <div class="social-icon"><i class="fab fa-instagram"></i></div>
+                            <div class="social-icon"><i class="fab fa-twitter"></i></div>
+                            <div class="social-icon"><i class="fab fa-youtube"></i></div>
+                            <div class="social-icon"><i class="fab fa-pinterest"></i></div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Section -->
+                    <div class="faq-section">
+                        <h3>Frequently Asked Questions</h3>
+                        <div class="faq-item">
+                            <h4>How can I submit my own recipe?</h4>
+                            <p>You can submit your recipe through our contact form or email us directly. We review all submissions and feature the best ones on our website.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Are all recipes tested?</h4>
+                            <p>Yes! Every recipe on FlavourNest is tested by our team and community members to ensure they work perfectly in home kitchens.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Can I request specific recipes?</h4>
+                            <p>Absolutely! Send us your recipe requests and we'll do our best to create and share them with our community.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h2>Send us a Message</h2>
+                    <form>
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="your.email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone (Optional)</label>
+                            <input type="tel" placeholder="+92 300 1234567">
+                        </div>
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <select required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="recipe">Recipe Submission</option>
+                                <option value="support">Technical Support</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="collaboration">Collaboration</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="5" placeholder="Tell us what's on your mind..." required></textarea>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" required>
+                                <span class="checkmark"></span>
+                                I agree to the <a href="#" class="link">Terms of Service</a> and <a href="#" class="link">Privacy Policy</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Recipe Submission Section -->
+            <div class="recipe-submission">
+                <h3>Share Your Recipe</h3>
+                <p>Have a family recipe you'd like to share with the FlavourNest community? We'd love to feature authentic Pakistani recipes from home cooks like you!</p>
+                <div class="submission-benefits">
+                    <div class="benefit-item">
+                        <i class="fas fa-star"></i>
+                        <span>Get featured on our website</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-users"></i>
+                        <span>Share with thousands of food lovers</span>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-heart"></i>
+                        <span>Preserve family traditions</span>
+                    </div>
+                </div>
+                <button class="submit-recipe-btn">Submit Recipe</button>
+            </div>
+
+            <!-- Newsletter Signup -->
+            <div class="newsletter-section">
+                <h3>Stay Updated</h3>
+                <p>Subscribe to our newsletter and never miss a new recipe or cooking tip!</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address">
+                    <button type="submit">Subscribe</button>
+                </div>
+                <p class="newsletter-note">We respect your privacy. Unsubscribe at any time.</p>
+            </div>
+
+            <!-- Contact Stats -->
+            <div class="contact-stats">
+                <div class="stat-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>1000+</h4>
+                        <p>Messages Received</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>24 Hours</h4>
+                        <p>Average Response Time</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-smile"></i>
+                    <div>
+                        <h4>98%</h4>
+                        <p>Customer Satisfaction</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <div>
+                        <h4>50+</h4>
+                        <p>Recipe Contributors</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>FlavourNest</span>
+                    </div>
+                    <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="desi.html">Desi Recipes</a></li>
+                        <li><a href="dessert.html">Desserts</a></li>
+                        <li><a href="Fast food.html">Fast Food</a></li>
+                        <li><a href="drinks.html">Drinks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Gujranwala, Pakistan</li>
+                        <li>hello@flavournest.pk</li>
+                        <li>+92 300 1234567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+<script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+</body>
+</html>

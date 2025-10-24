@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chinese Food Recipes</title>
+   <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+     body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #f5efe6, #efe8db);
+      margin: 0;
+      padding: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+   a.back-link {
+      position: absolute;
+      left: 30px;
+      top: 90px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      color: #6b4f36;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+      color: #e67e22;
+    }
+
+
+     /* Page Heading */
+    h1 {
+      color: #6b4f36;
+      font-size: 30px;
+      font-weight: 700;
+      margin: 0px 0 30px;
+      text-align: center;
+      font-family: "Playfair Display", serif;
+    } 
+    /* Recipe Card */
+    .recipe-card {
+      background: #f2eedd;
+      border-radius:38px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      border: 5px solid rgba(255,255,255,0.6);
+      width: 90%;
+      max-width: 700px;
+      margin-bottom: 30px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .recipe-card img {
+      width: 100%;
+      max-height: 350px;
+      object-fit: cover;
+      border-radius: 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+    }
+    .recipe-card h2 {
+      text-align: center;
+      color: #de6a0c;
+      margin: 10px 0 15px;
+      font-size: 28px;
+      font-family: "Playfair Display", serif;
+    }
+    table {
+      width: 90%;
+      margin: 10px 0 20px 0;
+      border-collapse: collapse;
+      text-align: left;
+      color: #4e3e33;
+    }
+    table th {
+      background: #e6dcc6;
+      padding: 8px;
+      font-weight: 600;
+      text-align: center;
+    }
+    table td {
+      border-bottom: 1px solid #d9cfc0;
+      padding: 6px;
+    }
+    .instructions {
+      font-size: 16px;
+      color: #4e3e33;
+      text-align: left;
+      width: 90%;
+      line-height: 1.6;
+    }
+
+
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+
+    @media (max-width: 600px) {
+      .recipe-card { width: 100%; padding: 15px; }
+      .recipe-card h2 { font-size: 22px; }
+      table { font-size: 14px; }
+      .nav-menu { display: none; }
+      .hamburger { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link active">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+
+  <a href="index.html#recipes" class="back-link">⬅ Back to Recipes</a>
+
+  <h1>🥡 Chinese Food</h1>
+
+  <!-- Recipe 1 -->
+  <div class="recipe-card">
+    <h2>Chicken Dumplings</h2>
+    <img src="Dumplings.jpeg" alt="Dumpling">
+    <table>
+      <tr><th>Ingredients</th></tr>
+      <tr><td>Dumpling wrappers – 10</td></tr>
+      <tr><td>Chicken mince – 200 g</td></tr>
+      <tr><td>Spring onion – 2 tbsp (chopped)</td></tr>
+      <tr><td>Soy sauce – 1 tbsp</td></tr>
+      <tr><td>Sesame oil – 1 tsp</td></tr>
+    </table>
+    <div class="instructions">
+      <strong>Instructions:</strong><br>
+      Mix chicken, onion, soy sauce, and sesame oil. Fill in wrappers, seal edges, and steam or pan-fry until cooked. Serve with soy sauce dip.
+    </div>
+  </div>
+
+  <!-- Recipe 2 -->
+  <div class="recipe-card">
+    <h2>Chicken Fried Rice</h2>
+    <img src="chicken fried rice.png" alt="Fried Rice">
+    <table>
+      <tr><th>Ingredients</th></tr>
+      <tr><td>Cooked rice – 2 cups</td></tr>
+      <tr><td>Chicken cubes – 1 cup</td></tr>
+      <tr><td>Mixed vegetables – 1 cup</td></tr>
+      <tr><td>Soy sauce – 2 tbsp</td></tr>
+      <tr><td>Oil – 2 tbsp</td></tr>
+    </table>
+    <div class="instructions">
+      <strong>Instructions:</strong><br>
+      Heat oil, sauté chicken and vegetables, add rice, soy sauce, and stir fry for 3-4 mins. Serve hot.
+    </div>
+  </div>
+
+  <!-- Recipe 3 -->
+  <div class="recipe-card">
+    <h2>Chicken Manchurian</h2>
+    <img src="menchurian.jpeg" alt="Chicken Manchurian">
+    <table>
+      <tr><th>Ingredients</th></tr>
+      <tr><td>Boneless chicken – 250 g</td></tr>
+      <tr><td>Cornflour – 3 tbsp</td></tr>
+      <tr><td>Soy sauce – 2 tbsp</td></tr>
+      <tr><td>Garlic – 1 tbsp</td></tr>
+      <tr><td>Capsicum + Onion cubes</td></tr>
+    </table>
+    <div class="instructions">
+      <strong>Instructions:</strong><br>
+      Coat chicken with cornflour, fry until golden. Stir-fry garlic, veggies, add sauces and chicken. Simmer for 5 mins & serve with rice.
+    </div>
+  </div>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>FlavourNest</span>
+                </div>
+                <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="desi.html">Desi Recipes</a></li>
+                    <li><a href="dessert.html">Desserts</a></li>
+                    <li><a href="Fast food.html">Fast Food</a></li>
+                    <li><a href="drinks.html">Drinks</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>Gujranwala, Pakistan</li>
+                    <li>hello@flavournest.pk</li>
+                    <li>+92 300 1234567</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+        </div>
+    </div>
+</footer>
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+</body>
+</html>

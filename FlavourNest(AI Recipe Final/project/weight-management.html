@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weight Management with Pakistani Food - FlavourNest</title>
+    <link rel="stylesheet" href="pms.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+</style>
+</head>
+<body>
+   <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link active">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+
+    <!-- Article Section -->
+    <section class="section active">
+        <div class="container">
+            <!-- Back Navigation -->
+            <div style="margin-bottom: 30px; padding-top: 30px;">
+                <a href="diet-tips.html" class="view-all-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Diet Tips
+                </a>
+            </div>
+
+            <!-- Article Header -->
+            <div class="about-story">
+                <div class="story-header">
+                    <i class="fas fa-balance-scale"></i>
+                    <div>
+                        <h1>Weight Management with Pakistani Food</h1>
+                        <p>Discover how to maintain a healthy weight while enjoying traditional Pakistani cuisine</p>
+                    </div>
+                </div>
+                
+                <!-- Article Meta -->
+                <div class="post-meta" style="margin-bottom: 30px; display: flex; justify-content: space-between; align-items: center;">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <span class="post-category">Diet Tips</span>
+                        <span style="color: #999; font-size: 0.9rem;">7 min read</span>
+                    </div>
+                    <div class="author-info" style="display: flex; align-items: center; gap: 15px;">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <p class="author-name">Dr. Fatima Wellness</p>
+                            <p class="post-date">3 weeks ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Image -->
+                <div style="margin-bottom: 40px; border-radius: 16px; overflow: hidden;">
+                    <img src="tips1.jpeg" style="width:100%; height:100%; object-fit:contain;" />
+              </div>
+
+                <!-- Article Content -->
+                <div class="story-text">
+                    <p>Discover how to maintain a healthy weight while enjoying traditional Pakistani cuisine. Learn about portion control, meal timing, and ingredient substitutions that can help you achieve your health goals. Focus on lean proteins like chicken and fish, increase vegetable content in curries, and choose brown rice over white rice for better nutrition and sustained energy.</p>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Understanding Pakistani Cuisine and Weight Management</h3>
+                    <p>Pakistani cuisine is rich in flavors and nutrients, but traditional cooking methods often use generous amounts of oil and ghee. The key to weight management is not avoiding these foods entirely, but learning how to enjoy them in moderation while making smart choices.</p>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Smart Protein Choices</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Lean Meat Options</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Chicken breast:</strong> Remove skin and choose grilled or baked preparations</li>
+                        <li><strong>Fish:</strong> Rich in omega-3 fatty acids and lower in calories</li>
+                        <li><strong>Lean cuts of beef:</strong> Choose sirloin or tenderloin cuts</li>
+                        <li><strong>Mutton:</strong> Opt for leg cuts and trim visible fat</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Plant-Based Proteins</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Lentils (Dal):</strong> High in protein and fiber, very filling</li>
+                        <li><strong>Chickpeas:</strong> Great for curries and salads</li>
+                        <li><strong>Black beans:</strong> Excellent source of protein and fiber</li>
+                        <li><strong>Paneer:</strong> Choose low-fat versions or make at home</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Carbohydrate Management</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Better Rice Choices</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Brown rice:</strong> Higher fiber content keeps you full longer</li>
+                        <li><strong>Quinoa:</strong> Complete protein and lower glycemic index</li>
+                        <li><strong>Mixed grain rice:</strong> Combine white and brown rice</li>
+                        <li><strong>Portion control:</strong> Use smaller bowls and measure portions</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Bread Alternatives</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Whole wheat roti:</strong> Higher fiber than white flour</li>
+                        <li><strong>Multigrain bread:</strong> More nutrients and fiber</li>
+                        <li><strong>Smaller portions:</strong> One roti instead of two</li>
+                        <li><strong>Vegetable rotis:</strong> Add spinach or other vegetables to dough</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Vegetable Enhancement Strategies</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Increasing Vegetable Content</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Fill half your plate:</strong> Make vegetables the main component</li>
+                        <li><strong>Add to curries:</strong> Include carrots, peas, and bell peppers</li>
+                        <li><strong>Vegetable-based dishes:</strong> Choose sabzi over meat dishes more often</li>
+                        <li><strong>Salads:</strong> Start meals with fresh vegetable salads</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Low-Calorie Vegetable Options</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Leafy greens:</strong> Spinach, mustard greens, lettuce</li>
+                        <li><strong>Cruciferous vegetables:</strong> Cauliflower, cabbage, broccoli</li>
+                        <li><strong>Cucumbers and tomatoes:</strong> High water content, very filling</li>
+                        <li><strong>Bell peppers:</strong> Low calories, high nutrients</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Portion Control Techniques</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Visual Portion Guides</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Protein:</strong> Palm-sized portion (3-4 oz)</li>
+                        <li><strong>Rice/Roti:</strong> Cupped hand portion (1/2 cup)</li>
+                        <li><strong>Vegetables:</strong> Two cupped hands (1 cup)</li>
+                        <li><strong>Oil/Ghee:</strong> Thumb tip (1 teaspoon)</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Mindful Eating Practices</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Eat slowly:</strong> Take 20 minutes to finish meals</li>
+                        <li><strong>Chew thoroughly:</strong> Aids digestion and satiety</li>
+                        <li><strong>No distractions:</strong> Avoid TV or phone while eating</li>
+                        <li><strong>Listen to hunger cues:</strong> Stop when satisfied, not full</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Meal Timing and Frequency</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Optimal Meal Schedule</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Breakfast:</strong> Protein-rich meal within 2 hours of waking</li>
+                        <li><strong>Lunch:</strong> Balanced meal with vegetables, protein, and carbs</li>
+                        <li><strong>Dinner:</strong> Lighter meal, eaten 3 hours before bedtime</li>
+                        <li><strong>Snacks:</strong> Healthy options between meals if needed</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Healthy Pakistani Snacks</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Roasted chickpeas:</strong> High protein, crunchy snack</li>
+                        <li><strong>Fruit chaat:</strong> Fresh fruits with minimal chaat masala</li>
+                        <li><strong>Yogurt with cucumber:</strong> Cooling and filling</li>
+                        <li><strong>Handful of nuts:</strong> Almonds, walnuts in moderation</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Cooking Method Modifications</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Oil Reduction Techniques</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Use non-stick pans:</strong> Requires less oil for cooking</li>
+                        <li><strong>Steam vegetables:</strong> Before adding to curries</li>
+                        <li><strong>Grill or bake:</strong> Instead of frying</li>
+                        <li><strong>Use cooking spray:</strong> For light coating</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Flavor Without Calories</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Herbs and spices:</strong> Add flavor without calories</li>
+                        <li><strong>Lemon juice:</strong> Brightens flavors naturally</li>
+                        <li><strong>Vinegar:</strong> Adds tang without calories</li>
+                        <li><strong>Fresh aromatics:</strong> Ginger, garlic, onions</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Sample Weight Management Meal Plan</h3>
+                    <div style="background: #f5f1eb; padding: 25px; border-radius: 12px; margin: 25px 0;">
+                        <h4 style="color: #8b4513; margin-bottom: 15px;">Day 1:</h4>
+                        <p><strong>Breakfast:</strong> Vegetable omelet with whole wheat toast</p>
+                        <p><strong>Lunch:</strong> Grilled chicken with mixed vegetable curry and small portion brown rice</p>
+                        <p><strong>Snack:</strong> Yogurt with cucumber</p>
+                        <p><strong>Dinner:</strong> Dal with spinach and one roti</p>
+                        
+                        <h4 style="color: #8b4513; margin: 20px 0 15px 0;">Day 2:</h4>
+                        <p><strong>Breakfast:</strong> Oatmeal with nuts and fruits</p>
+                        <p><strong>Lunch:</strong> Fish curry with vegetables and quinoa</p>
+                        <p><strong>Snack:</strong> Roasted chickpeas</p>
+                        <p><strong>Dinner:</strong> Vegetable soup with grilled chicken</p>
+                    </div>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Exercise and Pakistani Lifestyle</h3>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Walking after meals:</strong> Traditional practice that aids digestion</li>
+                        <li><strong>Active cooking:</strong> Cooking itself burns calories</li>
+                        <li><strong>Family activities:</strong> Play with children, garden work</li>
+                        <li><strong>Stairs instead of elevators:</strong> Simple daily exercise</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Hydration and Weight Management</h3>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Water before meals:</strong> Helps with portion control</li>
+                        <li><strong>Green tea:</strong> Boosts metabolism naturally</li>
+                        <li><strong>Limit sugary drinks:</strong> Choose water or unsweetened beverages</li>
+                        <li><strong>Herbal teas:</strong> Fennel or mint tea after meals</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Conclusion</h3>
+                    <p>Weight management with Pakistani food is absolutely achievable with the right approach. Focus on portion control, choose lean proteins, increase vegetable intake, and use healthier cooking methods. Remember, sustainable weight management is about making long-term lifestyle changes, not short-term restrictions. Enjoy your favorite Pakistani dishes in moderation while maintaining a balanced, healthy diet.</p>
+                </div>
+            </div>
+
+            <!-- Related Articles -->
+            <div class="health-tips">
+                <h3>Related Articles</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h4><a href="healthy-cooking-tips.html" class="link">Healthy Cooking Tips</a></h4>
+                        <p>Learn techniques to make Pakistani dishes healthier.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4><a href="diabetes-friendly.html" class="link">Diabetes-Friendly Recipes</a></h4>
+                        <p>Discover how to modify recipes for diabetic diets.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+  <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>FlavourNest</span>
+                    </div>
+                    <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="desi.html">Desi Recipes</a></li>
+                        <li><a href="dessert.html">Desserts</a></li>
+                        <li><a href="Fast food.html">Fast Food</a></li>
+                        <li><a href="drinks.html">Drinks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Gujranwala, Pakistan</li>
+                        <li>hello@flavournest.pk</li>
+                        <li>+92 300 1234567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+<script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

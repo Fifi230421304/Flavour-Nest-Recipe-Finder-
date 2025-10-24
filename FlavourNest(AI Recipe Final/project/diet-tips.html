@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet Tips - FlavourNest Blog</title>
+    <link rel="stylesheet" href="pro.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+</style>
+</head>
+<body>
+    <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link active">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+    <!-- Diet Tips Section -->
+    <section class="section active">
+        <div class="container">
+            <div class="page-header">
+                <h1>Diet Tips</h1>
+                <p>Expert advice on maintaining a healthy diet with traditional Pakistani cuisine</p>
+            </div>
+
+            <!-- Back to Blog -->
+            <div style="margin-bottom: 30px;">
+                <a href="blog.html" class="view-all-btn">
+                    <i class="fas fa-arrow-left"></i> Back to All Posts
+                </a>
+            </div>
+
+            <!-- Blog Categories -->
+            <div class="blog-categories">
+                <div class="category-tag" onclick="window.location.href='blog.html'">All Posts</div>
+                <div class="category-tag" onclick="window.location.href='health-nutrition.html'">Health & Nutrition</div>
+                <div class="category-tag" onclick="window.location.href='seasonal-recipes.html'">Seasonal Recipes</div>
+                <div class="category-tag active">Diet Tips</div>
+                <div class="category-tag" onclick="window.location.href='food-stories.html'">Food Stories</div>
+            </div>
+
+            <!-- Diet Tips Posts -->
+            <div class="blog-posts">
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="ramdan1.jpeg" alt="Ramadan Iftar">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Diet Tips</span>
+                            <span class="read-time">6 min read</span>
+                        </div>
+                        <h2>Healthy Ramadan Iftar Ideas</h2>
+                        <p>Nutritious and delicious iftar recipes that will keep you energized throughout the holy month. Breaking your fast with the right foods is crucial for maintaining energy and health during Ramadan. Start with dates and water, then move to light soups, fresh fruits, and balanced meals that include proteins, healthy carbs, and vegetables. Avoid fried foods and opt for grilled or baked alternatives.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Nutritionist Sara Ahmed</p>
+                                    <p class="post-date">1 week ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='healthy-ramadan-iftar.html'">Read Full Article</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="health1.jpeg" alt="Healthy Cooking">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Diet Tips</span>
+                            <span class="read-time">5 min read</span>
+                        </div>
+                        <h2>Healthy Cooking Tips for Pakistani Cuisine</h2>
+                        <p>Learn how to make your favorite Pakistani dishes healthier without compromising on taste. Simple substitutions and cooking techniques that can reduce oil content, increase nutritional value, and make traditional recipes suitable for modern dietary needs and health goals. Use yogurt instead of cream, grill instead of frying, and add more vegetables to traditional dishes.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Chef Nutritionist Hina Ahmad</p>
+                                    <p class="post-date">2 weeks ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='healthy-cooking-tips.html'">Read Full Article</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="tips1.jpeg" alt="Weight Management">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Diet Tips</span>
+                            <span class="read-time">7 min read</span>
+                        </div>
+                        <h2>Weight Management with Pakistani Food</h2>
+                        <p>Discover how to maintain a healthy weight while enjoying traditional Pakistani cuisine. Learn about portion control, meal timing, and ingredient substitutions that can help you achieve your health goals. Focus on lean proteins like chicken and fish, increase vegetable content in curries, and choose brown rice over white rice for better nutrition and sustained energy.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Dr. Fatima Wellness</p>
+                                    <p class="post-date">3 weeks ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='weight-management.html'">Read Full Article</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="diab.jpeg" alt="Diabetes Friendly">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Diet Tips</span>
+                            <span class="read-time">8 min read</span>
+                        </div>
+                        <h2>Diabetes-Friendly Pakistani Recipes</h2>
+                        <p>Managing diabetes doesn't mean giving up your favorite Pakistani dishes. Learn how to modify traditional recipes to make them suitable for diabetic diets. Use whole grains, reduce sugar content, increase fiber, and choose cooking methods that preserve nutrients while keeping blood sugar levels stable. Discover diabetic-friendly versions of biryani, curry, and desserts.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Dr. Ahmed Diabetes Specialist</p>
+                                    <p class="post-date">1 month ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='diabetes-friendly.html'">Read Full Article</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+    
+    <footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>FlavourNest</span>
+                </div>
+                <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="desi.html">Desi Recipes</a></li>
+                    <li><a href="dessert.html">Desserts</a></li>
+                    <li><a href="Fast food.html">Fast Food</a></li>
+                    <li><a href="drinks.html">Drinks</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>Gujranwala, Pakistan</li>
+                    <li>hello@flavournest.pk</li>
+                    <li>+92 300 1234567</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+        </div>
+    </div>
+</footer>
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+<script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+
+</html>

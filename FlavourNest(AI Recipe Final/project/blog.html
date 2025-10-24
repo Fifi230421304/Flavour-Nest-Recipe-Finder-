@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - FlavourNest</title>
+    <link rel="stylesheet" href="ssstyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+</style>
+</head>
+<body>
+    <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link active">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+
+    <!-- Blog Section -->
+    <section class="section active">
+        <div class="container">
+            <div class="page-header">
+                <h1>FlavourNest Blog</h1>
+                <p>Discover the stories behind your favorite dishes, learn about nutrition, and get inspired by seasonal recipes</p>
+            </div>
+
+            <!-- Featured Quote -->
+            <div class="featured-quote">
+                <blockquote>
+                    <p>"Tell me what you eat, and I will tell you what you are."</p>
+                    <footer>— Jean Anthelme Brillat-Savarin, French Gastronome</footer>
+                </blockquote>
+            </div>
+
+            <!-- Blog Categories -->
+            <div class="blog-categories">
+                <div class="category-tag active" onclick="showAllPosts()">All Posts</div>
+                <div class="category-tag" onclick="window.location.href='health-nutrition.html'">Health & Nutrition</div>
+                <div class="category-tag" onclick="window.location.href='seasonal-recipes.html'">Seasonal Recipes</div>
+                <div class="category-tag" onclick="window.location.href='diet-tips.html'">Diet Tips</div>
+                <div class="category-tag" onclick="window.location.href='food-stories.html'">Food Stories</div>
+            </div>
+
+            <!-- Blog Posts -->
+            <div class="blog-posts">
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="spice1.jpeg" alt="Pakistani Spices">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Health & Nutrition</span>
+                            <span class="read-time">5 min read</span>
+                        </div>
+                        <h2>Benefits of Traditional Pakistani Spices</h2>
+                        <p>Discover the incredible health benefits of turmeric, cumin, coriander and other spices commonly used in Pakistani cuisine. Traditional Pakistani spices are not just flavor enhancers; they are powerhouses of nutrition and health benefits. Turmeric contains curcumin, which has powerful anti-inflammatory properties and can help boost immunity.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Dr. Fatima Khan</p>
+                                    <p class="post-date">2 days ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='health-nutrition.html'">Read More</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="season1.jpeg" alt="Seasonal Recipes">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Seasonal</span>
+                            <span class="read-time">7 min read</span>
+                        </div>
+                        <h2>Seasonal  Recipes of Pakistan</h2>
+                        <p>“Pakistani seasonal recipes celebrate nature’s bounty – from light summer meals and refreshing mango treats to hearty winter classics like Sarson ka Saag and Nihari, each season brings its own unique flavors to the table.”</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Chef Ahmed Ali</p>
+                                    <p class="post-date">5 days ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='seasonal-recipes.html'">Read More</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="ramadan1.jpeg" alt="Ramadan Iftar">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Diet & Nutrition</span>
+                            <span class="read-time">6 min read</span>
+                        </div>
+                        <h2>Healthy Ramadan Iftar Ideas</h2>
+                        <p>Nutritious and delicious iftar recipes that will keep you energized throughout the holy month. Breaking your fast with the right foods is crucial for maintaining energy and health during Ramadan. Start with dates and water, then move to light soups, fresh fruits, and balanced meals.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Nutritionist Sara Ahmed</p>
+                                    <p class="post-date">1 week ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='diet-tips.html'">Read More</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="dishes1.jpeg" alt="Food Stories">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Food Stories</span>
+                            <span class="read-time">8 min read</span>
+                        </div>
+                        <h2>The Story Behind Pakistan's Beloved Dish</h2>
+                        <p>“Pakistan’s beloved dishes reflect its rich culture — from spicy Biryani and flavorful Karahi to comforting Nihari, Paye, and the winter favorite Sarson ka Saag with Makai ki Roti, every meal carries warmth, tradition, and togetherness.”
+                        </p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Food Historian Tariq Shah</p>
+                                    <p class="post-date">1 week ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='food-stories.html'">Read More</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Health Tips Section -->
+            <div class="health-tips">
+                <h3>Weekly Health Tips</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h4>Benefits of Traditional Desi Cooking</h4>
+                        <ul>
+                            <li>Turmeric reduces inflammation and boosts immunity</li>
+                            <li>Ginger aids digestion and reduces nausea</li>
+                            <li>Cumin helps with iron absorption</li>
+                            <li>Coriander seeds regulate blood sugar levels</li>
+                            <li>Cardamom improves respiratory health</li>
+                            <li>Fennel seeds aid in digestion and fresh breath</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <h4>Seasonal Eating Guide</h4>
+                        <ul>
+                            <li>Winter: Warm foods like haleem, nihari, and hot tea</li>
+                            <li>Summer: Cool drinks like lassi, rooh afza, and fresh fruits</li>
+                            <li>Monsoon: Light soups and steamed foods</li>
+                            <li>Spring: Fresh vegetables and detoxifying dishes</li>
+                            <li>Ramadan: Balanced iftar with dates, fruits, and proteins</li>
+                            <li>Eid: Traditional sweets in moderation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Famous Food Quotes -->
+            <div class="food-quotes">
+                <div class="quote-card">
+                    <blockquote>
+                        <p>"One cannot think well, love well, sleep well, if one has not dined well."</p>
+                        <footer>— Virginia Woolf</footer>
+                    </blockquote>
+                </div>
+                <div class="quote-card">
+                    <blockquote>
+                        <p>"Food is our common ground, a universal experience."</p>
+                        <footer>— James Beard</footer>
+                    </blockquote>
+                </div>
+                <div class="quote-card">
+                    <blockquote>
+                        <p>"Let food be thy medicine and medicine be thy food."</p>
+                        <footer>— Hippocrates</footer>
+                    </blockquote>
+                </div>
+                <div class="quote-card">
+                    <blockquote>
+                        <p>"The discovery of a new dish does more for human happiness than the discovery of a new star."</p>
+                        <footer>— Jean Anthelme Brillat-Savarin</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>FlavourNest</span>
+                </div>
+                <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="desi.html">Desi Recipes</a></li>
+                    <li><a href="dessert.html">Desserts</a></li>
+                    <li><a href="Fast food.html">Fast Food</a></li>
+                    <li><a href="drinks.html">Drinks</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>Gujranwala, Pakistan</li>
+                    <li>hello@flavournest.pk</li>
+                    <li>+92 300 1234567</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+        </div>
+    </div>
+</footer>
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+<script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Stories - FlavourNest Blog</title>
+    <link rel="stylesheet" href="pro.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+</style></head>
+<body>
+   <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link active">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+
+    <!-- Food Stories Section -->
+    <section class="section active">
+        <div class="container">
+            <div class="page-header">
+                <h1>Food Stories</h1>
+                <p>Discover the rich history and cultural significance behind Pakistan's most beloved dishes</p>
+            </div>
+
+            <!-- Back to Blog -->
+            <div style="margin-bottom: 30px;">
+                <a href="blog.html" class="view-all-btn">
+                    <i class="fas fa-arrow-left"></i> Back to All Posts
+                </a>
+            </div>
+
+            <!-- Blog Categories -->
+            <div class="blog-categories">
+                <div class="category-tag" onclick="window.location.href='blog.html'">All Posts</div>
+                <div class="category-tag" onclick="window.location.href='health-nutrition.html'">Health & Nutrition</div>
+                <div class="category-tag" onclick="window.location.href='seasonal-recipes.html'">Seasonal Recipes</div>
+                <div class="category-tag" onclick="window.location.href='diet-tips.html'">Diet Tips</div>
+                <div class="category-tag active">Food Stories</div>
+            </div>
+
+            <!-- Food Stories Posts -->
+            <div class="blog-posts">
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="Mutton Karahi.jpeg" alt="Karahi Story">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Food Stories</span>
+                            <span class="read-time">8 min read</span>
+                        </div>
+                        <h2>The Story Behind Karahi: Pakistan's Beloved Dish</h2>
+                        <p>Dive into the rich history of Karahi, one of Pakistan's most beloved dishes. From its origins in the tribal areas to becoming a household staple across the country, learn about the cultural significance and regional variations of this iconic dish that brings families together. The traditional wok-like cooking vessel gives this dish its name and unique flavor profile that has been passed down through generations.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Food Historian Tariq Shah</p>
+                                    <p class="post-date">1 week ago</p>
+                                </div>
+                            </div>
+                                                <button class="read-more-btn" onclick="window.location.href='karahi-story.html'">
+  Read Article 
+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="biyaani.jpeg" alt="Biryani History">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Food Stories</span>
+                            <span class="read-time">10 min read</span>
+                        </div>
+                        <h2>The Royal Journey of Biryani: From Persia to Pakistan</h2>
+                        <p>Explore the fascinating journey of Biryani from the royal kitchens of Persia to becoming Pakistan's national dish. Learn about the Mughal influence, regional variations like Sindhi, Karachi, and Lahori biryani, and how each region added its own unique touch to this aromatic rice dish. Discover the stories of the royal cooks who perfected this culinary masterpiece over centuries.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Culinary Expert Ayesha Khan</p>
+                                    <p class="post-date">2 weeks ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='biryani-story.html'">Read Full Story</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="niharri.jpeg" alt="Nihari Origins">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Food Stories</span>
+                            <span class="read-time">7 min read</span>
+                        </div>
+                        <h2>Nihari: The Dawn Dish of Old Delhi</h2>
+                        <p>Uncover the fascinating history of Nihari, the slow-cooked stew that was once the breakfast of Mughal royalty. Learn how this dish traveled from the streets of Old Delhi to become a beloved Pakistani tradition. Discover the stories of the original Nihari vendors and how this dish became synonymous with weekend family gatherings and special occasions across Pakistan.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Heritage Chef Malik Ahmad</p>
+                                    <p class="post-date">3 weeks ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='nihari-story.html'">Read Full Story</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="chai.jpeg" alt="Chai Culture">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Food Stories</span>
+                            <span class="read-time">6 min read</span>
+                        </div>
+                        <h2>The Cultural Significance of Chai in Pakistani Society</h2>
+                        <p>Explore how chai became more than just a beverage in Pakistani culture. From the bustling tea stalls of Karachi to the cozy family gatherings in Punjab, discover how this simple drink became the thread that weaves through Pakistani social fabric. Learn about different regional preparations, the art of chai-making, and the social rituals surrounding this beloved beverage.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Cultural Writer Zara Malik</p>
+                                    <p class="post-date">1 month ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='chai-significance.html'">Read Full Story</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="street food.jpeg" alt="Street Food Culture">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Food Stories</span>
+                            <span class="read-time">9 min read</span>
+                        </div>
+                        <h2>The Evolution of Pakistani Street Food Culture</h2>
+                        <p>Take a journey through the vibrant world of Pakistani street food, from the gol gappay vendors of Lahore to the bun kebab stalls of Karachi. Discover how street food became an integral part of Pakistani urban culture, the stories of legendary vendors, and how these humble dishes reflect the creativity and resilience of Pakistani people. Learn about the social dynamics and community bonds formed around street food culture.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Street Food Expert Hassan Ali</p>
+                                    <p class="post-date">1 month ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='street-food-culture.html'">Read Full Story</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+<!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>FlavourNest</span>
+                    </div>
+                    <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="desi.html">Desi Recipes</a></li>
+                        <li><a href="dessert.html">Desserts</a></li>
+                        <li><a href="Fast food.html">Fast Food</a></li>
+                        <li><a href="drinks.html">Drinks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Gujranwala, Pakistan</li>
+                        <li>hello@flavournest.pk</li>
+                        <li>+92 300 1234567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+            </div>
+        </div>
+    </footer>
+   <script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+<script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

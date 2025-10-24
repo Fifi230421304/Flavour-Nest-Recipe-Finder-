@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diabetes-Friendly Pakistani Recipes - FlavourNest</title>
+    <link rel="stylesheet" href="pms.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+</style>
+</head>
+<body>
+    <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link active">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+
+    <!-- Article Section -->
+    <section class="section active">
+        <div class="container">
+            <!-- Back Navigation -->
+            <div style="margin-bottom: 30px; padding-top: 30px;">
+                <a href="diet-tips.html" class="view-all-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Diet Tips
+                </a>
+            </div>
+
+            <!-- Article Header -->
+            <div class="about-story">
+                <div class="story-header">
+                    <i class="fas fa-heartbeat"></i>
+                    <div>
+                        <h1>Diabetes-Friendly Pakistani Recipes</h1>
+                        <p>Managing diabetes doesn't mean giving up your favorite Pakistani dishes</p>
+                    </div>
+                </div>
+                
+                <!-- Article Meta -->
+                <div class="post-meta" style="margin-bottom: 30px; display: flex; justify-content: space-between; align-items: center;">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <span class="post-category">Diet Tips</span>
+                        <span style="color: #999; font-size: 0.9rem;">8 min read</span>
+                    </div>
+                    <div class="author-info" style="display: flex; align-items: center; gap: 15px;">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <p class="author-name">Dr. Ahmed Diabetes Specialist</p>
+                            <p class="post-date">1 month ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Image -->
+                <div style="margin-bottom: 40px; border-radius: 16px; overflow: hidden;">
+                    <img src="diab.jpeg" style="width:100%; height:100%; object-fit:contain;" />
+                </div>
+
+                <!-- Article Content -->
+                <div class="story-text">
+                    <p>Managing diabetes doesn't mean giving up your favorite Pakistani dishes. Learn how to modify traditional recipes to make them suitable for diabetic diets. Use whole grains, reduce sugar content, increase fiber, and choose cooking methods that preserve nutrients while keeping blood sugar levels stable. Discover diabetic-friendly versions of biryani, curry, and desserts.</p>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Understanding Diabetes and Pakistani Cuisine</h3>
+                    <p>Pakistani cuisine can be adapted for diabetes management by focusing on low glycemic index foods, portion control, and balanced nutrition. The key is to maintain the authentic flavors while making smart ingredient substitutions.</p>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Key Principles for Diabetic-Friendly Cooking</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Carbohydrate Management</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Choose complex carbs:</strong> Brown rice, whole wheat, quinoa</li>
+                        <li><strong>Control portions:</strong> Limit rice and bread servings</li>
+                        <li><strong>Add fiber:</strong> Include vegetables and legumes</li>
+                        <li><strong>Monitor timing:</strong> Spread carbs throughout the day</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Sugar Alternatives</h4>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Stevia:</strong> Natural, zero-calorie sweetener</li>
+                        <li><strong>Monk fruit:</strong> Natural sweetener with no blood sugar impact</li>
+                        <li><strong>Dates:</strong> Use sparingly for natural sweetness</li>
+                        <li><strong>Cinnamon:</strong> Helps regulate blood sugar naturally</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Diabetic-Friendly Recipe Modifications</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Healthy Biryani</h4>
+                    <p><strong>Modifications:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Use brown basmati rice mixed with cauliflower rice</li>
+                        <li>Increase vegetable content (carrots, peas, beans)</li>
+                        <li>Use lean chicken breast or fish</li>
+                        <li>Reduce oil and use yogurt for moisture</li>
+                        <li>Add extra spices for flavor without calories</li>
+                    </ul>
+
+                    <p><strong>Recipe:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>1 cup brown basmati rice</li>
+                        <li>1 cup cauliflower rice</li>
+                        <li>500g chicken breast, cubed</li>
+                        <li>2 cups mixed vegetables</li>
+                        <li>1 cup yogurt</li>
+                        <li>Biryani spices and herbs</li>
+                        <li>2 tbsp olive oil (instead of ghee)</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Low-Carb Dal</h4>
+                    <p><strong>Ingredients:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>1 cup mixed lentils (moong, masoor)</li>
+                        <li>2 cups spinach, chopped</li>
+                        <li>1 cup bottle gourd, cubed</li>
+                        <li>1 onion, chopped</li>
+                        <li>2 tomatoes, chopped</li>
+                        <li>Turmeric, cumin, coriander powder</li>
+                        <li>1 tbsp olive oil</li>
+                        <li>Fresh herbs for garnish</li>
+                    </ul>
+
+                    <p><strong>Method:</strong></p>
+                    <ol style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Cook lentils with turmeric until soft</li>
+                        <li>Sauté onions in minimal oil</li>
+                        <li>Add tomatoes and spices</li>
+                        <li>Add cooked lentils and vegetables</li>
+                        <li>Simmer until vegetables are tender</li>
+                        <li>Garnish with fresh herbs</li>
+                    </ol>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Sugar-Free Kheer</h4>
+                    <p><strong>Ingredients:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>1/4 cup brown rice</li>
+                        <li>2 cups unsweetened almond milk</li>
+                        <li>1 cup low-fat milk</li>
+                        <li>Stevia to taste</li>
+                        <li>4-5 cardamom pods</li>
+                        <li>2 tbsp chopped almonds</li>
+                        <li>1 tbsp pistachios</li>
+                        <li>Cinnamon powder</li>
+                    </ul>
+
+                    <p><strong>Method:</strong></p>
+                    <ol style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Soak rice for 30 minutes</li>
+                        <li>Boil almond milk with cardamom</li>
+                        <li>Add rice and cook on low heat</li>
+                        <li>Add regular milk gradually</li>
+                        <li>Cook until rice is completely soft</li>
+                        <li>Add stevia and nuts</li>
+                        <li>Serve chilled with cinnamon</li>
+                    </ol>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Vegetable-Rich Curry Modifications</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Diabetic-Friendly Chicken Curry</h4>
+                    <p><strong>Modifications:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Use skinless chicken breast</li>
+                        <li>Add extra vegetables (bell peppers, zucchini)</li>
+                        <li>Use tomato puree instead of cream</li>
+                        <li>Reduce oil to 1 tablespoon</li>
+                        <li>Add fiber with okra or green beans</li>
+                    </ul>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">High-Fiber Vegetable Curry</h4>
+                    <p><strong>Ingredients:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Mixed vegetables (cauliflower, broccoli, carrots)</li>
+                        <li>1 cup green beans</li>
+                        <li>1 cup okra</li>
+                        <li>2 onions, sliced</li>
+                        <li>3 tomatoes, chopped</li>
+                        <li>Curry spices</li>
+                        <li>Fresh herbs</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Healthy Snack Options</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Baked Vegetable Pakoras</h4>
+                    <p><strong>Ingredients:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>1 cup besan (gram flour)</li>
+                        <li>Mixed vegetables (onion, spinach, cauliflower)</li>
+                        <li>Spices (turmeric, red chili, cumin)</li>
+                        <li>1 tbsp oil</li>
+                        <li>Water as needed</li>
+                    </ul>
+
+                    <p><strong>Method:</strong></p>
+                    <ol style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Mix besan with spices and minimal oil</li>
+                        <li>Add vegetables and water to make thick batter</li>
+                        <li>Shape into small balls</li>
+                        <li>Bake at 180°C for 20-25 minutes</li>
+                        <li>Serve with mint chutney</li>
+                    </ol>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Diabetic-Friendly Fruit Chaat</h4>
+                    <p><strong>Ingredients:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>1 apple, cubed</li>
+                        <li>1 pear, cubed</li>
+                        <li>1/2 cup pomegranate seeds</li>
+                        <li>1 cucumber, cubed</li>
+                        <li>Mint leaves</li>
+                        <li>Lemon juice</li>
+                        <li>Black salt</li>
+                        <li>Chaat masala (minimal)</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Meal Planning for Diabetics</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Sample Daily Menu</h4>
+                    <div style="background: #f5f1eb; padding: 25px; border-radius: 12px; margin: 25px 0;">
+                        <p><strong>Breakfast:</strong> Vegetable omelet with whole wheat toast</p>
+                        <p><strong>Mid-morning:</strong> Handful of almonds</p>
+                        <p><strong>Lunch:</strong> Grilled chicken with mixed vegetable curry and small portion brown rice</p>
+                        <p><strong>Afternoon snack:</strong> Cucumber and yogurt</p>
+                        <p><strong>Dinner:</strong> Dal with extra vegetables and one whole wheat roti</p>
+                        <p><strong>Evening:</strong> Sugar-free kheer (small portion)</p>
+                    </div>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Cooking Tips for Diabetics</h3>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Use herbs and spices:</strong> Add flavor without calories or carbs</li>
+                        <li><strong>Steam vegetables:</strong> Preserves nutrients and natural flavors</li>
+                        <li><strong>Grill or bake:</strong> Reduces oil content significantly</li>
+                        <li><strong>Add vinegar:</strong> Can help lower blood sugar response</li>
+                        <li><strong>Include protein:</strong> Helps stabilize blood sugar levels</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Blood Sugar Monitoring</h3>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li>Test blood sugar before and after meals</li>
+                        <li>Keep a food diary to track responses</li>
+                        <li>Work with healthcare providers for personalized plans</li>
+                        <li>Adjust portions based on blood sugar readings</li>
+                        <li>Stay consistent with meal timing</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Conclusion</h3>
+                    <p>Managing diabetes while enjoying Pakistani cuisine is entirely possible with the right modifications and mindful eating. Focus on whole grains, lean proteins, plenty of vegetables, and controlled portions. Remember to work with your healthcare team to create a meal plan that works for your specific needs and always monitor your blood sugar levels to understand how different foods affect you.</p>
+                </div>
+            </div>
+
+            <!-- Related Articles -->
+            <div class="health-tips">
+                <h3>Related Articles</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h4><a href="weight-management.html" class="link">Weight Management</a></h4>
+                        <p>Learn how to maintain healthy weight with Pakistani food.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4><a href="health-nutrition.html" class="link">Health & Nutrition</a></h4>
+                        <p>Discover the nutritional benefits of Pakistani ingredients.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>FlavourNest</span>
+                </div>
+                <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="desi.html">Desi Recipes</a></li>
+                    <li><a href="dessert.html">Desserts</a></li>
+                    <li><a href="Fast food.html">Fast Food</a></li>
+                    <li><a href="drinks.html">Drinks</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>Gujranwala, Pakistan</li>
+                    <li>hello@flavournest.pk</li>
+                    <li>+92 300 1234567</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+        </div>
+    </div>
+</footer>
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+<script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

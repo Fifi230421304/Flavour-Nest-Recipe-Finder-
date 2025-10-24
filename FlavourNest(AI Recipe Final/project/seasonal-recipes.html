@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seasonal Recipes - FlavourNest Blog</title>
+    <link rel="stylesheet" href="pro.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <link rel="stylesheet" href="pms.css">
+<style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+</style>
+    </head>
+<body>
+    <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link active">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+    <!-- Seasonal Recipes Section -->
+    <section class="section active">
+        <div class="container">
+            <div class="page-header">
+                <h1>Seasonal Winter  Recipes</h1>
+                <p>Discover traditional Pakistani Winter recipes perfect for every season and weather</p>
+            </div>
+
+            <!-- Back to Blog -->
+            <div style="margin-bottom: 30px;">
+                <a href="blog.html" class="view-all-btn">
+                    <i class="fas fa-arrow-left"></i> Back to All Posts
+                </a>
+            </div>
+
+            <!-- Blog Categories -->
+            <div class="blog-categories">
+                <div class="category-tag" onclick="window.location.href='blog.html'">All Posts</div>
+                <div class="category-tag" onclick="window.location.href='health-nutrition.html'">Health & Nutrition</div>
+                <div class="category-tag active">Seasonal Recipes</div>
+                <div class="category-tag" onclick="window.location.href='diet-tips.html'">Diet Tips</div>
+                <div class="category-tag" onclick="window.location.href='food-stories.html'">Food Stories</div>
+            </div>
+
+            <!-- Seasonal Recipe Posts -->
+            <div class="blog-posts">
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="winter1.jpeg" alt="Winter Recipes">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Seasonal</span>
+                            <span class="read-time">7 min read</span>
+                        </div>
+                        <h2>Seasonal Winter Recipes for Pakistan</h2>
+                        <p>Pakistan’s beloved dishes reflect its rich culture — from spicy Biryani and flavorful Karahi to comforting Nihari, Paye, and the winter favorite Sarson ka Saag with Makai ki Roti, every meal carries warmth, tradition, and togetherness.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Chef Ahmed Ali</p>
+                                    <p class="post-date">5 days ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='winter-recipes.html'">
+  Read Full Recipe
+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="download (1).jpeg" alt="Summer Drinks">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Seasonal</span>
+                            <span class="read-time">4 min read</span>
+                        </div>
+                        <h2>Beat the Heat:Summer Drinks</h2>
+                        <p>“Beat the heat with refreshing summer drinks — from icy lemonades and fruity smoothies to sweet Lassi, Rooh Afza sharbat, and chilled Falooda, each sip brings instant coolness on hot days.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Chef Zara Hussain</p>
+                                    <p class="post-date">2 weeks ago</p>
+                                </div>
+                            </div>
+                            <button class="read-more-btn" onclick="window.location.href='summer-drinks.html'">Read Full Recipe</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="pako.jpeg" alt="Monsoon Food">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Seasonal</span>
+                            <span class="read-time">6 min read</span>
+                        </div>
+                        <h2>Monsoon Comfort Foods: Pakoras and More</h2>
+                        <p>Embrace the rainy season with these perfect monsoon comfort foods. From crispy pakoras and samosas to warm soups and chai, discover the foods that make Pakistani monsoons special. Learn about the tradition of enjoying hot, fried snacks while watching the rain, and get authentic recipes for the most popular monsoon treats that bring families together.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Home Chef Fatima Sheikh</p>
+                                    <p class="post-date">3 weeks ago</p>
+                                </div>
+                            </div>
+                                <button class="read-more-btn" onclick="window.location.href='monsoon-comfort-foods.html'">Read Full Recipe</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="spring.png" alt="Spring Vegetables">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Seasonal</span>
+                            <span class="read-time">8 min read</span>
+                        </div>
+                        <h2>Spring Vegetables: Fresh & Healthy Dishes</h2>
+                        <p>Welcome spring with fresh, seasonal vegetables in traditional Pakistani preparations. Discover how to make the most of spring produce like fresh peas, spinach, and seasonal greens. Learn about traditional spring dishes like Saag, Aloo Matar, and fresh vegetable curries that celebrate the season's bounty while providing essential nutrients after the winter months.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Seasonal Chef Ayesha Rahman</p>
+                                    <p class="post-date">1 month ago</p>
+                                </div>
+                            </div>
+                                <button class="read-more-btn" onclick="window.location.href='spring-vegetables.html'">Read Full Recipe</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <img src="fes.jpeg" alt="Festival Foods">
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Seasonal</span>
+                            <span class="read-time">9 min read</span>
+                        </div>
+                        <h2>Festival Season Specialties: Eid and Beyond</h2>
+                        <p>Celebrate Pakistani festivals with traditional seasonal specialties. From Eid ul Fitr's sweet treats to Eid ul Adha's meat dishes, learn about the foods that make each celebration special. Discover recipes for festival favorites like Sheer Khurma, Qorma, and traditional sweets that have been part of Pakistani celebrations for generations.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div>
+                                    <p class="author-name">Festival Chef Malik Hassan</p>
+                                    <p class="post-date">1 month ago</p>
+                                </div>
+                            </div>
+                                <button class="read-more-btn" onclick="window.location.href='festival-specialties.html'">Read Full Recipe</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+  <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>FlavourNest</span>
+                    </div>
+                    <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="desi.html">Desi Recipes</a></li>
+                        <li><a href="dessert.html">Desserts</a></li>
+                        <li><a href="Fast food.html">Fast Food</a></li>
+                        <li><a href="drinks.html">Drinks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Gujranwala, Pakistan</li>
+                        <li>hello@flavournest.pk</li>
+                        <li>+92 300 1234567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+<script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fast Food Recipes</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #f5efe6, #efe8db);
+      margin: 0;
+      padding: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+
+    /* Back Link */
+   
+a.back-link {
+      position: absolute;
+      left: 30px;
+      top: 90px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      color: #6b4f36;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+      color: #e67e22;
+    }
+h1 {
+      color: #6b4f36;
+      font-size: 32px;
+      margin: 20px 0 30px;
+      text-align: center;
+      font-family: "Playfair Display", serif;
+    }
+
+    /* Recipe Card Style */
+    .recipe-card {
+      background: #f2eedd;
+      border-radius: 28px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      border: 5px solid rgba(255,255,255,0.6);
+      width: 90%;
+      max-width: 700px;
+      margin-bottom: 30px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .recipe-card img {
+      width: 100%;
+      max-height: 350px;
+      object-fit: cover;
+      border-radius: 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+    }
+    .recipe-card h2 {
+      text-align: center;
+      color: #de6a0c;
+      margin: 10px 0 15px;
+      font-size: 28px;
+      font-family: "Playfair Display", serif;
+    }
+    table {
+      width: 90%;
+      margin: 10px 0 20px 0;
+      border-collapse: collapse;
+      text-align: left;
+      color: #4e3e33;
+    }
+    table th {
+      background: #e6dcc6;
+      padding: 8px;
+      font-weight: 600;
+      text-align: center;
+    }
+    table td {
+      border-bottom: 1px solid #d9cfc0;
+      padding: 6px;
+    }
+    .instructions {
+      font-size: 16px;
+      color: #4e3e33;
+      text-align: left;
+      width: 90%;
+      line-height: 1.6;
+    }
+
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+
+    @media (max-width: 600px) {
+      .recipe-card { width: 100%; padding: 15px; }
+      .recipe-card h2 { font-size: 22px; }
+      table { font-size: 14px; }
+      .nav-menu { display: none; }
+      .hamburger { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link active">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+  <a href="index.html#recipes" class="back-link">⬅ Back to Recipes</a>
+
+  <h1>🍔 Fast Food Recipes</h1>   
+
+  <!-- Recipe 1 -->
+  <div class="recipe-card">
+    <h2>Chicken Burger</h2>
+    <img src="burger.jpeg" alt="Burger">
+    <table>
+      <tr><th>Ingredient</th><th>Quantity</th></tr>
+      <tr><td>Chicken mince</td><td>250 g</td></tr>
+      <tr><td>Burger buns</td><td>2</td></tr>
+      <tr><td>Onion (sliced)</td><td>1 small</td></tr>
+      <tr><td>Lettuce leaves</td><td>2</td></tr>
+      <tr><td>Cheese slice</td><td>2</td></tr>
+      <tr><td>Salt & Pepper</td><td>To taste</td></tr>
+      <tr><td>Oil/Butter</td><td>2 tbsp</td></tr>
+    </table>
+    <div class="instructions">
+      <strong>Instructions:</strong><br>
+      Shape chicken mince into patties, season with salt and pepper, and fry until cooked.
+      Toast buns with butter, layer lettuce, patty, cheese, onions, and cover with top bun.
+      Serve with fries.
+    </div>
+  </div>
+
+  <!-- Recipe 2 -->
+  <div class="recipe-card">
+    <h2>Hot Dog</h2>
+    <img src="Air Fryer Hot Dogs.jpeg" alt="Hot Dog">
+    <table>
+      <tr><th>Ingredient</th><th>Quantity</th></tr>
+      <tr><td>Hot dog sausages</td><td>2</td></tr>
+      <tr><td>Hot dog buns</td><td>2</td></tr>
+      <tr><td>Onion (chopped)</td><td>1 small</td></tr>
+      <tr><td>Mustard sauce</td><td>2 tbsp</td></tr>
+      <tr><td>Ketchup</td><td>2 tbsp</td></tr>
+      <tr><td>Butter</td><td>1 tbsp</td></tr>
+    </table>
+    <div class="instructions">
+      <strong>Instructions:</strong><br>
+      Grill or fry sausages until done. Toast buns with butter, place sausages inside,
+      and top with onions, mustard, and ketchup. Serve warm.
+    </div>
+  </div>
+
+  <!-- Recipe 3 -->
+  <div class="recipe-card">
+    <h2>Pizza Margherita</h2>
+    <img src="pizza.jpeg" alt="Pizza">
+    <table>
+      <tr><th>Ingredient</th><th>Quantity</th></tr>
+      <tr><td>Pizza base</td><td>1 (medium)</td></tr>
+      <tr><td>Tomato sauce</td><td>1/2 cup</td></tr>
+      <tr><td>Mozzarella cheese</td><td>1 cup (grated)</td></tr>
+      <tr><td>Fresh basil leaves</td><td>6-8</td></tr>
+      <tr><td>Olive oil</td><td>1 tbsp</td></tr>
+    </table>
+    <div class="instructions">
+      <strong>Instructions:</strong><br>
+      Spread tomato sauce on pizza base, add mozzarella, and top with basil.
+      Drizzle olive oil and bake in oven until cheese melts and base turns crispy.
+    </div>
+  </div>
+
+  <!-- Recipe 4 -->
+  <div class="recipe-card">
+    <h2>Chicken Shawarma</h2>
+    <img src="shawarma.jpeg" alt="Shawarma">
+    <table>
+      <tr><th>Ingredient</th><th>Quantity</th></tr>
+      <tr><td>Chicken breast (sliced)</td><td>300 g</td></tr>
+      <tr><td>Pita bread</td><td>2</td></tr>
+      <tr><td>Yogurt</td><td>3 tbsp</td></tr>
+      <tr><td>Garlic paste</td><td>1 tsp</td></tr>
+      <tr><td>Lemon juice</td><td>1 tbsp</td></tr>
+      <tr><td>Spices (cumin, paprika, salt)</td><td>1 tsp each</td></tr>
+      <tr><td>Vegetables (lettuce, cucumber, tomato)</td><td>As needed</td></tr>
+    </table>
+    <div class="instructions">
+      <strong>Instructions:</strong><br>
+      Marinate chicken with yogurt, garlic, lemon, and spices.
+      Grill until cooked. Place in pita bread with veggies and sauce,
+      then roll tightly. Serve hot.
+    </div>
+  </div>
+
+  <!-- Recipe 5 -->
+  <div class="recipe-card">
+    <h2>French Fries</h2>
+    <img src="fires.jpeg" alt="Fries">
+    <table>
+      <tr><th>Ingredient</th><th>Quantity</th></tr>
+      <tr><td>Potatoes</td><td>3 large</td></tr>
+      <tr><td>Salt</td><td>1 tsp</td></tr>
+      <tr><td>Oil (for frying)</td><td>As needed</td></tr>
+    </table>
+    <div class="instructions">
+      <strong>Instructions:</strong><br>
+      Peel and cut potatoes into strips, soak in water for 30 minutes.
+      Drain and fry in hot oil until golden and crispy. Sprinkle with salt and serve with ketchup.
+    </div>
+  </div>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>FlavourNest</span>
+                </div>
+                <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="desi.html">Desi Recipes</a></li>
+                    <li><a href="dessert.html">Desserts</a></li>
+                    <li><a href="Fast food.html">Fast Food</a></li>
+                    <li><a href="drinks.html">Drinks</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>Gujranwala, Pakistan</li>
+                    <li>hello@flavournest.pk</li>
+                    <li>+92 300 1234567</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+        </div>
+    </div>
+</footer>
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+</body>
+</html>

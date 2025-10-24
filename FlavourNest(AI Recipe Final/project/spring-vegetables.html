@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring Vegetables: Fresh and Healthy Pakistani Dishes - FlavourNest</title>
+    <link rel="stylesheet" href="pms.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+</style>
+</head>
+<body>
+    <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link active">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+
+    <!-- Article Section -->
+    <section class="section active">
+        <div class="container">
+            <!-- Back Navigation -->
+            <div style="margin-bottom: 30px; padding-top: 30px;">
+                <a href="seasonal-recipes.html" class="view-all-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Seasonal Recipes
+                </a>
+            </div>
+
+            <!-- Article Header -->
+            <div class="about-story">
+                <div class="story-header">
+                    <i class="fas fa-seedling"></i>
+                    <div>
+                        <h1>Spring Vegetables: Fresh and Healthy Pakistani Dishes</h1>
+                        <p>Welcome spring with fresh, seasonal vegetables in traditional Pakistani preparations</p>
+                    </div>
+                </div>
+                
+                <!-- Article Meta -->
+                <div class="post-meta" style="margin-bottom: 30px; display: flex; justify-content: space-between; align-items: center;">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <span class="post-category">Seasonal</span>
+                        <span style="color: #999; font-size: 0.9rem;">8 min read</span>
+                    </div>
+                    <div class="author-info" style="display: flex; align-items: center; gap: 15px;">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <p class="author-name">Seasonal Chef Ayesha Rahman</p>
+                            <p class="post-date">1 month ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Image -->
+                <div style="margin-bottom: 40px; border-radius: 16px; overflow: hidden;">
+                    <img src="spring.png" style="width:100%; height:100%; object-fit:contain;" />
+                </div>
+
+                <!-- Article Content -->
+                <div class="story-text">
+                    <p>Welcome spring with fresh, seasonal vegetables in traditional Pakistani preparations. Discover how to make the most of spring produce like fresh peas, spinach, and seasonal greens. Learn about traditional spring dishes like Saag, Aloo Matar, and fresh vegetable curries that celebrate the season's bounty while providing essential nutrients after the winter months.</p>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Spring's Nutritional Bounty</h3>
+                    <p>Spring vegetables are nature's way of providing us with the nutrients we need after winter. Fresh greens are rich in vitamins A, C, and K, while peas provide protein and fiber. These seasonal ingredients help detoxify the body and boost energy levels.</p>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Traditional Spring Recipes</h3>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Sarson ka Saag (Mustard Greens)</h4>
+                    <p><strong>Ingredients:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>1 kg mustard greens, chopped</li>
+                        <li>250g spinach, chopped</li>
+                        <li>100g bathua (chenopodium), optional</li>
+                        <li>4-5 green chilies</li>
+                        <li>1 inch ginger</li>
+                        <li>4-5 garlic cloves</li>
+                        <li>2 tbsp cornmeal (makki ka atta)</li>
+                        <li>Salt to taste</li>
+                        <li>2 tbsp ghee</li>
+                        <li>1 onion, sliced</li>
+                    </ul>
+
+                    <p><strong>Method:</strong></p>
+                    <ol style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Boil greens with green chilies, ginger, and garlic until tender</li>
+                        <li>Blend coarsely, leaving some texture</li>
+                        <li>Add cornmeal and cook on low heat for 30 minutes</li>
+                        <li>In a separate pan, fry onions in ghee until golden</li>
+                        <li>Pour over saag and serve with makki ki roti</li>
+                    </ol>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Aloo Matar (Potato and Pea Curry)</h4>
+                    <p><strong>Ingredients:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>4 medium potatoes, cubed</li>
+                        <li>1 cup fresh green peas</li>
+                        <li>2 onions, chopped</li>
+                        <li>3 tomatoes, chopped</li>
+                        <li>1 tbsp ginger-garlic paste</li>
+                        <li>1 tsp cumin seeds</li>
+                        <li>1 tsp coriander powder</li>
+                        <li>1/2 tsp turmeric powder</li>
+                        <li>1 tsp red chili powder</li>
+                        <li>1/2 tsp garam masala</li>
+                        <li>3 tbsp oil</li>
+                        <li>Fresh coriander for garnish</li>
+                    </ul>
+
+                    <p><strong>Method:</strong></p>
+                    <ol style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Heat oil and add cumin seeds</li>
+                        <li>Add onions and cook until golden</li>
+                        <li>Add ginger-garlic paste and cook for 1 minute</li>
+                        <li>Add tomatoes and spices, cook until oil separates</li>
+                        <li>Add potatoes and peas with water</li>
+                        <li>Cover and cook until vegetables are tender</li>
+                        <li>Garnish with fresh coriander</li>
+                    </ol>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Palak Paneer (Spinach with Cottage Cheese)</h4>
+                    <p><strong>Ingredients:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>500g fresh spinach</li>
+                        <li>250g paneer, cubed</li>
+                        <li>2 onions, chopped</li>
+                        <li>3 tomatoes, chopped</li>
+                        <li>1 tbsp ginger-garlic paste</li>
+                        <li>2 green chilies</li>
+                        <li>1 tsp cumin seeds</li>
+                        <li>1/2 tsp turmeric powder</li>
+                        <li>1 tsp coriander powder</li>
+                        <li>1/2 cup cream</li>
+                        <li>3 tbsp oil</li>
+                        <li>Salt to taste</li>
+                    </ul>
+
+                    <p><strong>Method:</strong></p>
+                    <ol style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Blanch spinach and blend to smooth paste</li>
+                        <li>Lightly fry paneer cubes and set aside</li>
+                        <li>Heat oil, add cumin seeds and onions</li>
+                        <li>Add ginger-garlic paste and green chilies</li>
+                        <li>Add tomatoes and spices, cook well</li>
+                        <li>Add spinach puree and cook for 10 minutes</li>
+                        <li>Add paneer and cream, simmer for 5 minutes</li>
+                    </ol>
+
+                    <h4 style="color: #d2691e; font-size: 1.2rem; margin: 25px 0 15px 0;">Mixed Vegetable Curry (Sabzi)</h4>
+                    <p><strong>Ingredients:</strong></p>
+                    <ul style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>1 cup cauliflower florets</li>
+                        <li>1 cup green beans, chopped</li>
+                        <li>2 carrots, sliced</li>
+                        <li>1 cup fresh peas</li>
+                        <li>2 potatoes, cubed</li>
+                        <li>2 onions, sliced</li>
+                        <li>3 tomatoes, chopped</li>
+                        <li>1 tbsp ginger-garlic paste</li>
+                        <li>Whole spices (bay leaf, cardamom, cinnamon)</li>
+                        <li>Ground spices (turmeric, coriander, cumin)</li>
+                        <li>Fresh herbs for garnish</li>
+                    </ul>
+
+                    <p><strong>Method:</strong></p>
+                    <ol style="margin: 15px 0; padding-left: 30px; line-height: 1.6;">
+                        <li>Heat oil and add whole spices</li>
+                        <li>Add onions and cook until golden</li>
+                        <li>Add ginger-garlic paste and tomatoes</li>
+                        <li>Add ground spices and cook until fragrant</li>
+                        <li>Add vegetables starting with harder ones</li>
+                        <li>Cover and cook until all vegetables are tender</li>
+                        <li>Garnish with fresh herbs</li>
+                    </ol>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Spring Cooking Tips</h3>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li>Choose fresh, tender vegetables for best flavor</li>
+                        <li>Don't overcook greens to preserve nutrients</li>
+                        <li>Use minimal water when cooking to retain vitamins</li>
+                        <li>Add fresh herbs at the end of cooking</li>
+                        <li>Combine different textures for interesting dishes</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Health Benefits of Spring Vegetables</h3>
+                    <ul style="margin: 20px 0; padding-left: 30px; line-height: 1.8;">
+                        <li><strong>Detoxification:</strong> Spring greens help cleanse the liver</li>
+                        <li><strong>Energy boost:</strong> Fresh vegetables provide natural energy</li>
+                        <li><strong>Immune support:</strong> High vitamin C content boosts immunity</li>
+                        <li><strong>Digestive health:</strong> Fiber aids in healthy digestion</li>
+                        <li><strong>Weight management:</strong> Low-calorie, nutrient-dense foods</li>
+                    </ul>
+
+                    <h3 style="color: #8b4513; font-size: 1.5rem; margin: 30px 0 20px 0;">Conclusion</h3>
+                    <p>Spring vegetables offer a wonderful opportunity to refresh our diet after winter. These traditional Pakistani preparations not only taste delicious but also provide essential nutrients needed for the changing season. Embrace the bounty of spring and enjoy these healthy, flavorful dishes with your family.</p>
+                </div>
+            </div>
+
+            <!-- Related Articles -->
+            <div class="health-tips">
+                <h3>Related Articles</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h4><a href="monsoon-comfort-foods.html" class="link">Monsoon Comfort Foods</a></h4>
+                        <p>Discover perfect rainy season recipes.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4><a href="health-nutrition.html" class="link">Health & Nutrition</a></h4>
+                        <p>Learn about the nutritional benefits of vegetables.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+  <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>FlavourNest</span>
+                    </div>
+                    <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="desi.html">Desi Recipes</a></li>
+                        <li><a href="dessert.html">Desserts</a></li>
+                        <li><a href="Fast food.html">Fast Food</a></li>
+                        <li><a href="drinks.html">Drinks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Gujranwala, Pakistan</li>
+                        <li>hello@flavournest.pk</li>
+                        <li>+92 300 1234567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+<script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - FlavourNest</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+</style>
+</head>
+<body>
+   <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link">Blog</a></li>
+      <li><a href="about.html" class="nav-link active">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link">Blog</a></li>
+    <li><a href="about.html" class="nav-link active">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+    <!-- About Section -->
+    <section class="section active">
+        <div class="container">
+            <div class="page-header">
+                <h1>About FlavourNest</h1>
+                <p>Preserving Pakistani culinary heritage one recipe at a time</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-story">
+                    <div class="story-header">
+                        <i class="fas fa-utensils"></i>
+                        <div>
+                            <h2>Our Story</h2>
+                            <p>Founded in 2024 with a passion for authentic flavors</p>
+                        </div>
+                    </div>
+                    <div class="story-text">
+                        <p>FlavourNest was born from a deep love for Pakistani cuisine and the desire to preserve our rich culinary heritage. We understand that food is more than just sustenance—it's a connection to our roots, our families, and our culture.</p>
+                        <p>Our platform brings together traditional family recipes passed down through generations alongside modern healthy adaptations that fit today's lifestyle. Whether you're a seasoned cook or just starting your culinary journey, we're here to guide you through the aromatic world of Pakistani flavors.</p>
+                        <p>From the bustling streets of Karachi to the mountainous regions of the North, we celebrate the diversity of Pakistani cuisine. Our recipes are tested by home cooks, for home cooks, ensuring that every dish you create will bring the authentic taste of Pakistan to your table.</p>
+                        <p>We believe that cooking is an art form that brings families together. Every recipe on FlavourNest comes with detailed instructions, helpful tips, and the story behind the dish. Our goal is to make traditional Pakistani cooking accessible to everyone, regardless of their cooking experience.</p>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <i class="fas fa-book-open"></i>
+                        <h3>500+ Recipes</h3>
+                        <p>Carefully curated traditional and modern recipes from all regions of Pakistan</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Community Driven</h3>
+                        <p>Recipes shared by families across Pakistan, tested and loved by thousands</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-heart"></i>
+                        <h3>Made with Love</h3>
+                        <p>Every recipe tested with care and passion in real Pakistani kitchens</p>
+                    </div>
+                </div>
+
+                <div class="mission-section">
+                    <h3>Our Mission</h3>
+                    <p>To make authentic Pakistani cooking accessible to everyone, regardless of their skill level. We believe that good food brings people together, and we want to help you create memorable meals that celebrate our rich culinary traditions.</p>
+                    <p>Join us in preserving and sharing the flavors that make Pakistani cuisine so special. Together, we're building a community where food lovers can discover, share, and celebrate the tastes of home.</p>
+                </div>
+
+                <!-- Team Section -->
+                <div class="team-section">
+                    <h3>Meet Our Team</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h4>Chef Fatima Ahmed</h4>
+                            <p class="member-role">Head Chef & Recipe Developer</p>
+                            <p>With 15 years of experience in traditional Pakistani cooking, Chef Fatima ensures every recipe maintains its authentic taste while being accessible to home cooks.</p>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h4>Dr. Ayesha Khan</h4>
+                            <p class="member-role">Nutritionist & Health Expert</p>
+                            <p>Dr. Ayesha brings her expertise in nutrition to help create healthier versions of traditional recipes without compromising on taste.</p>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h4>Ahmed Ali</h4>
+                            <p class="member-role">Food Photographer & Content Creator</p>
+                            <p>Ahmed captures the beauty of Pakistani cuisine through his lens, making every dish look as delicious as it tastes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Values Section -->
+                <div class="values-section">
+                    <h3>Our Values</h3>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <i class="fas fa-star"></i>
+                            <h4>Authenticity</h4>
+                            <p>We preserve the traditional methods and flavors that make Pakistani cuisine unique and special.</p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-users"></i>
+                            <h4>Community</h4>
+                            <p>We believe in building a community of food lovers who share their knowledge and experiences.</p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Health</h4>
+                            <p>We promote healthy cooking practices while maintaining the delicious taste of traditional recipes.</p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h4>Education</h4>
+                            <p>We educate our community about the nutritional benefits and cultural significance of Pakistani cuisine.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Journey Section -->
+                <div class="journey-section">
+                    <h3>Our Journey</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-date">2024</div>
+                            <div class="timeline-content">
+                                <h4>FlavourNest Launch</h4>
+                                <p>Started with 50 traditional recipes from our founders' family collections</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2024</div>
+                            <div class="timeline-content">
+                                <h4>Community Growth</h4>
+                                <p>Reached 1000+ registered users sharing their own family recipes</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2024</div>
+                            <div class="timeline-content">
+                                <h4>Recipe Expansion</h4>
+                                <p>Expanded to 500+ recipes covering all major Pakistani cuisine categories</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">Future</div>
+                            <div class="timeline-content">
+                                <h4>Mobile App Launch</h4>
+                                <p>Planning to launch our mobile app with offline recipe access and meal planning</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+       <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>FlavourNest</span>
+                    </div>
+                    <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="desi.html">Desi Recipes</a></li>
+                        <li><a href="dessert.html">Desserts</a></li>
+                        <li><a href="Fast food.html">Fast Food</a></li>
+                        <li><a href="drinks.html">Drinks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Gujranwala, Pakistan</li>
+                        <li>hello@flavournest.pk</li>
+                        <li>+92 300 1234567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+            </div>
+        </div>
+    </footer>
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+</script>
+<script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+</body>
+</html>

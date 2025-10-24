@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes - FlavourNest</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+/* Mobile menu hidden by default */
+.mobile-menu {
+  display: none;
+  list-style: none;
+  background: #fff8f0;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin: 10px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #8b4513;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* When active class is toggled, menu becomes visible */
+.mobile-menu.active {
+  display: block;
+}
+</style>
+</head>
+<body>
+    <!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <i class="fas fa-utensils"></i>
+      <span>FlavourNest</span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="recipes.html" class="nav-link active">Recipes</a></li>
+      <li><a href="blog.html" class="nav-link">Blog</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Mobile Menu (Hidden by Default) -->
+  <ul class="mobile-menu" id="mobileMenu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="recipes.html" class="nav-link active">Recipes</a></li>
+    <li><a href="blog.html" class="nav-link">Blog</a></li>
+    <li><a href="about.html" class="nav-link">About Us</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+</nav>
+
+    <!-- Recipes Section -->
+    <section class="section active">
+        <div class="container">
+            <div class="page-header">
+                <h1>Recipe Collection</h1>
+                <p>Discover authentic Pakistani recipes organized by category</p>
+            </div>
+
+            
+
+            <!-- Saved Recipes -->
+            <div id="saved-recipes" class="saved-section" style="display: none;">
+                <h2><i class="fas fa-heart"></i> Saved Recipes</h2>
+                <div id="saved-list" class="saved-list"></div>
+            </div>
+
+            <!-- Recipe Categories-->
+             <section id="recipe">
+                <div class="recipe-section">
+                    <div class="container">
+                        <h2>Recipe Categories</h2>
+    <div class="categories-grid large">
+        <a href="desi.html">
+            <div class="category-card detailed" data-category="desi">
+                <div class="category-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="category-info">
+                    <h3>Desi Recipes</h3>
+                    <p>Traditional Pakistani dishes including biryani, karahi, dal, and authentic curries that have been passed down through generations</p>
+                    
+                </div>
+            </div>
+        </a>
+        <a href="fast food.html">
+            <div class="category-card detailed" data-category="fast-food">
+                <div class="category-icon">
+                    <i class="fas fa-hamburger"></i>
+                </div>
+                <div class="category-info">
+                    <h3>Fast Food</h3>
+                    <p>Quick and tasty Pakistani street food favorites like samosas, pakoras, rolls, and modern fast food with desi twist</p>
+                    
+                </div>
+            </div>
+        </a>
+        <a href="drinks.html">
+            <div class="category-card detailed" data-category="drinks">
+                <div class="category-icon">
+                    <i class="fas fa-coffee"></i>
+                </div>
+                <div class="category-info">
+                    <h3>Drinks</h3>
+                    <p>Refreshing beverages from lassi to chai, fresh juices, traditional drinks like rooh afza and seasonal favorites</p>
+                   
+                </div>
+            </div>
+        </a>
+        <a href="soup.html">
+            <div class="category-card detailed" data-category="soups">
+                <div class="category-icon">
+                   <i class="fas fa-mug-hot fa-3x" style="color:#d75f27;"></i>
+
+                </div>
+                <div class="category-info">
+                    <h3>Soups</h3>
+                    <p>Warming soups perfect for any season, from chicken corn to lentil soups, yakhni, and healthy vegetable broths</p>
+                    
+                </div>
+            </div>
+        </a>
+        <a href="salad.html">
+            <div class="category-card detailed" data-category="salads">
+                <div class="category-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <div class="category-info">
+                    <h3>Salads</h3>
+                    <p>Fresh and healthy salad recipes with Pakistani flavors, raita varieties, kachumber, and seasonal vegetable salads</p>
+                    
+                </div>
+            </div>
+        </a>
+        <a href="dessert.html">
+            <div class="category-card detailed" data-category="desserts">
+                <div class="category-icon">
+                    <i class="fas fa-birthday-cake"></i>
+                </div>
+                <div class="category-info">
+                    <h3>Desserts</h3>
+                    <p>Sweet treats from gulab jamun to kheer, ras malai, traditional mithai, and modern fusion desserts</p>
+                    
+                </div>
+            </div>
+        </a>
+        <a href="chinese.html">
+            <div class="category-card detailed" data-category="chinese">
+                <div class="category-icon">
+                    <i class="fas fa-dragon"></i>
+                </div>
+                <div class="category-info">
+                    <h3>Chinese</h3>
+                    <p>Pakistani-Chinese fusion dishes popular in local restaurants like chicken manchurian, fried rice, and chow mein</p>
+                    
+                </div>
+            </div>
+        </a>
+        <a href="Appetizers.html">
+            <div class="category-card detailed" data-category="Appetizer">
+                <div class="category-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="category-info">
+                    <h3>Appetizers</h3>
+                    <p>Delicious starters and finger foods – perfect to kickstart any meal!</p>
+                   
+                </div>
+            </div>
+        </a>
+    </div>
+</div>
+</div>
+</section>
+    
+
+<section id="popular">
+    <div class="popular-section">
+        <div class="container"><h2>Popular Recipes</h2>
+    <div class="recipes-grid">
+       <!--Seekh Kabab Card --> 
+        <a href="seekh kabab.html">
+            <div class="recipe-card" data-id="2">
+                <div class="recipe-image">
+                    <img src="seekh kabab.png" alt="Seekh Kabab">
+                    
+                </div>
+                <div class="recipe-content">
+                    <span class="recipe-category">Desi</span>
+                    <h3>Seekh Kabab</h3>
+                    <p>Juicy minced meat skewers grilled with spices, a favorite Pakistani BBQ dish.</p>
+                    <div class="recipe-meta">
+                        <span><i class="far fa-clock"></i> 1 hour</span>
+                        <span><i class="fas fa-star"></i> 4.7</span>
+                    </div>
+                </div>
+            </div>
+        </a>
+        <!--Kheer Card -->
+        <a href="kheer.html">
+            <div class="recipe-card" data-id="3">
+                <div class="recipe-image">
+                    <img src="kheer.png" alt="Kheer">
+                
+                </div>
+                <div class="recipe-content">
+                    <span class="recipe-category">Desserts</span>
+                    <h3>Kheer</h3>
+                    <p>Creamy rice pudding flavored with cardamom and garnished with nuts, a classic Pakistani dessert.</p>
+                    <div class="recipe-meta">
+                        <span><i class="far fa-clock"></i>1 hour</span>
+                        <span><i class="fas fa-star"></i> 4.9</span>
+                    </div>
+                </div>
+            </div>
+        </a>
+        <!-- Haleem Card -->
+        <a href="Haleem.html">
+            <div class="recipe-card" data-id="4">
+                <div class="recipe-image">
+                    <img src="Haleem.png" alt="Haleem">
+                   
+                </div>
+                <div class="recipe-content">
+                    <span class="recipe-category">Desi</span>
+                    <h3>Haleem</h3>
+                    <p>Traditional Pakistani haleem made with wheat, lentils, and meat, slow-cooked for rich flavor.</p>
+                    <div class="recipe-meta">
+                        <span><i class="far fa-clock"></i>2 hour</span>
+                        <span><i class="fas fa-star"></i> 4.6</span>
+                    </div>
+                </div>
+            </div>
+        </a>
+        <!-- Mango Lassi Card -->
+        <a href="Mangolassi.html">
+            <div class="recipe-card" data-id="5">
+                <div class="recipe-image">
+                    <img src="mangolasii.png" alt="Mango Lassi">
+                    
+                </div>
+                <div class="recipe-content">
+                    <span class="recipe-category">Drinks</span>
+                    <h3>Mango Lassi</h3>
+                    <p>Refreshing yogurt drink blended with ripe mangoes, sugar, and ice, perfect for summer.</p>
+                    <div class="recipe-meta">
+                        <span><i class="far fa-clock"></i>30 mins</span>
+                        <span><i class="fas fa-star"></i> 4.5</span>
+                    </div>
+                </div>
+            </div>
+        </a>
+        <!-- Samosa Card -->
+        <a href="samosa.html">
+            <div class="recipe-card" data-id="6">
+                <div class="recipe-image">
+                    <img src="samosa.png" alt="Samosa">
+                </div>
+                <div class="recipe-content">
+                    <span class="recipe-category">Fast Food</span>
+                    <h3>Samosa</h3>
+                    <p>Crispy triangular pastry filled with spiced potatoes or meat, a popular Pakistani snack.</p>
+                    <div class="recipe-meta">
+                        <span><i class="far fa-clock"></i> 50 mins</span>
+                        <span><i class="fas fa-star"></i> 4.4</span>
+                    </div>
+                </div>
+            </div>
+        </a>
+    </div>
+</div>
+    </div>
+</section>
+           
+
+            <!-- Recipe Tips -->
+            <div class="recipe-tips">
+                <h3>Cooking Tips & Tricks</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h4>Perfect Rice Every Time</h4>
+                        <ul>
+                            <li>Soak basmati rice for 30 minutes before cooking</li>
+                            <li>Use 1:1.5 ratio of rice to water for fluffy results</li>
+                            <li>Add whole spices like cardamom and bay leaves</li>
+                            <li>Let it rest for 10 minutes after cooking</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <h4>Spice Storage & Usage</h4>
+                        <ul>
+                            <li>Store whole spices in airtight containers</li>
+                            <li>Grind spices fresh for maximum flavor</li>
+                            <li>Toast whole spices before grinding</li>
+                            <li>Replace ground spices every 6 months</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>FlavourNest</span>
+                    </div>
+                    <p>Bringing authentic Pakistani flavors to your kitchen with traditional recipes and modern twists.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="desi.html">Desi Recipes</a></li>
+                        <li><a href="dessert.html">Desserts</a></li>
+                        <li><a href="Fast food.html">Fast Food</a></li>
+                        <li><a href="drinks.html">Drinks</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Gujranwala, Pakistan</li>
+                        <li>hello@flavournest.pk</li>
+                        <li>+92 300 1234567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FlavourNest. All rights reserved. Made with ❤️ in Pakistan.</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("active");
+  }
+ </script>
+ <script>
+  // current page ka file name get karo
+  const currentLocation = window.location.pathname.split("/").pop();
+  const menuLinks = document.querySelectorAll(".nav-link");
+
+  menuLinks.forEach(link => {
+    if (link.getAttribute("href") === currentLocation) {
+      link.classList.add("active");
+    }
+  });
+</script>
+   </body>
+</html>
